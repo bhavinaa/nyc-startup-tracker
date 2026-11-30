@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-23T18:53:30+00:00",
-  "company_count": 764,
+  "generated_at": "2026-11-30T19:51:51+00:00",
+  "company_count": 765,
   "companies": [
     {
       "id": "yc-222",
@@ -2930,34 +2930,6 @@
       "sponsorship": null
     },
     {
-      "id": "yc-housewarming",
-      "name": "Housewarming",
-      "slug": "housewarming",
-      "one_liner": "Share casual moments with the people you care about",
-      "long_description": "Housewarming is social media and AI designed to bring you closer to your friends, not replace them or keep you isolated in an algorithm.\r\n\r\nWe've been building mega-viral consumer AI experiences since 2020. From the music discovery app Discz (1.5M users) to creative expression with Verse & Internet Bedroom (0-10 million users in 30 days, one of the fastest growing products of all-time) we like building at the frontier of technology in ways consumer truly love.\r\n\r\nHousewarming is our latest and most delightful product ever. Check it out, share moments with your friends, and let us know what you think :)",
-      "website": "https://housewarming.me",
-      "yc_url": "https://www.ycombinator.com/companies/housewarming",
-      "yc_batch": "Winter 2022",
-      "team_size": 4,
-      "stage": "Early",
-      "status": "Active",
-      "industries": [
-        "Consumer"
-      ],
-      "tags": [
-        "Consumer",
-        "Entertainment",
-        "Social",
-        "AI"
-      ],
-      "locations": [
-        "New York City, NY, USA"
-      ],
-      "is_hiring": true,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/8dc18b30f3ba3c2ca49e86ec5e15296059e9d89f.png",
-      "sponsorship": null
-    },
-    {
       "id": "yc-hype",
       "name": "Hype",
       "slug": "hype",
@@ -3629,7 +3601,7 @@
       "name": "Mbodi AI",
       "slug": "mbodi-ai",
       "one_liner": "Industrial Robots that Learn and Operate Like Humans",
-      "long_description": "Teach robots new skills through natural language and run reliably in production in minutes.\r\n\r\nMbodi combines generative AI and agent orchestration, turning everyday language and quick demos into precise, reliable robot actions for industrial automation.",
+      "long_description": "Mbodi is building an agentic intelligence system that enables robots to reason, adapt, and acquire new capabilities in the physical world. \r\n\r\nWe deploy robots that autonomously generate and compose skills to handle changing industrial and logistics tasks.",
       "website": "https://www.mbodi.ai/",
       "yc_url": "https://www.ycombinator.com/companies/mbodi-ai",
       "yc_batch": "Spring 2025",
@@ -4301,35 +4273,6 @@
       "sponsorship": null
     },
     {
-      "id": "yc-pango",
-      "name": "Pango",
-      "slug": "pango",
-      "one_liner": "Agentic OS for e-commerce operations",
-      "long_description": "Pango is a platform for e-commerce companies to use natural language to build agents and automate their logistics operations like delivery and returns.",
-      "website": "https://pango.ai/",
-      "yc_url": "https://www.ycombinator.com/companies/pango",
-      "yc_batch": "Summer 2026",
-      "team_size": 5,
-      "stage": "Early",
-      "status": "Active",
-      "industries": [
-        "B2B",
-        "Retail"
-      ],
-      "tags": [
-        "Logistics",
-        "E-commerce",
-        "Retail",
-        "AI"
-      ],
-      "locations": [
-        "New York City, NY, USA"
-      ],
-      "is_hiring": true,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/d6fb7711e26bf57516e7dcfa35cfadeb5d98b5b2.png",
-      "sponsorship": null
-    },
-    {
       "id": "yc-pangolin",
       "name": "Pangolin",
       "slug": "pangolin",
@@ -4721,35 +4664,6 @@
       ],
       "is_hiring": true,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/7af3ebc3d01b55f1bcbe3d6c0c7f7edbaae31b20.png",
-      "sponsorship": null
-    },
-    {
-      "id": "yc-prohostai",
-      "name": "ProhostAI",
-      "slug": "prohostai",
-      "one_liner": "AI Property Manager for Airbnb & Short-Term Rental Hosts",
-      "long_description": "ProhostAI is building an AI Property Manager for short-term rental hosts on Airbnb and other platforms. Our team consists of an ex-Airbnb Staff Data Scientist and Dropbox Sr Software Engineer who are also Superhosts with 9 properties worth $15M making $1.5M/yr.",
-      "website": "https://www.prohost.ai/",
-      "yc_url": "https://www.ycombinator.com/companies/prohostai",
-      "yc_batch": "Summer 2024",
-      "team_size": 5,
-      "stage": "Early",
-      "status": "Active",
-      "industries": [
-        "B2B"
-      ],
-      "tags": [
-        "SaaS",
-        "B2B",
-        "Travel",
-        "AI",
-        "AI Assistant"
-      ],
-      "locations": [
-        "New York City, NY, USA"
-      ],
-      "is_hiring": true,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/069321145273b85ba7d87787840c61562c041b8f.png",
       "sponsorship": null
     },
     {
@@ -6423,6 +6337,32 @@
       "sponsorship": null
     },
     {
+      "id": "yc-verdant",
+      "name": "Verdant",
+      "slug": "verdant",
+      "one_liner": "AI Agents to Make Local Gov Efficient",
+      "long_description": "Verdant sells AI agents to local government to make them more efficient. We're starting with permitting, the highest-volume workflow in local government that requires judgment. \r\n\r\nMany startups fail to sell to government, but not us - we've processed 200+ applications and gone from 0 to 4 paid deployments across 4 states with an average close time of 4 weeks.",
+      "website": "https://www.verdantapp.com/",
+      "yc_url": "https://www.ycombinator.com/companies/verdant",
+      "yc_batch": "Summer 2026",
+      "team_size": 2,
+      "stage": "Early",
+      "status": "Active",
+      "industries": [
+        "Government"
+      ],
+      "tags": [
+        "GovTech",
+        "AI"
+      ],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": true,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/4de79d62c0767417bcc285f4339875d51c92131b.png",
+      "sponsorship": null
+    },
+    {
       "id": "yc-jetlenses",
       "name": "Verse Medical",
       "slug": "jetlenses",
@@ -7592,7 +7532,7 @@
         "New York City, NY, USA"
       ],
       "is_hiring": false,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/422284c71061c1b13b2dea760955ab9a3fa6d01a.png",
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/136919ac18ebcc09ed9e1f93757b2c8fa8222594.png",
       "sponsorship": null
     },
     {
@@ -7676,11 +7616,11 @@
       "name": "Asterline",
       "slug": "asterline",
       "one_liner": "Quantitative trading of prediction markets",
-      "long_description": "Asterline is a quantitative trading firm that builds automated systems to exploit pricing inefficiencies in prediction markets. We built proprietary backtesting infrastructure to rapidly discover, validate, and deploy new strategies at scale.",
+      "long_description": "Asterline is building automated systems to trade and provide liquidity on new markets.",
       "website": "https://asterlinetrading.com",
       "yc_url": "https://www.ycombinator.com/companies/asterline",
       "yc_batch": "Winter 2027",
-      "team_size": 1,
+      "team_size": 2,
       "stage": "Early",
       "status": "Active",
       "industries": [
@@ -7688,6 +7628,7 @@
         "Asset Management"
       ],
       "tags": [
+        "Fintech",
         "Finance",
         "Trading"
       ],
@@ -7885,6 +7826,35 @@
       ],
       "is_hiring": false,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/79195177640dfecbfedb5a0b006bbe3683aa1f14.png",
+      "sponsorship": null
+    },
+    {
+      "id": "yc-avout",
+      "name": "Avout",
+      "slug": "avout",
+      "one_liner": "Financing the physical buildout of the American frontier",
+      "long_description": "Avout finances equipment for physical AI companies, starting with robot fleets, data centers, and data receivables.\r\n\r\nHardware startups pay for machines with venture equity, the most expensive money they'll raise. We package each deal so lenders can price it, match it to the right fund, and run it to close. Every deal adds to the record of how these machines perform, default and recover, which no lender has today.\r\n\r\nWe have 3 live deals for $7, $10M in LOIs from capital providers, and our first $1.5M term sheet for a data center company. \r\n\r\nArtem founded FarmTogether (YC W'18 accepted) and made farmland investable: $220M across 50 deals and 2,000 investors. FarmTogether is acting as our first capital partner where it has access to 40,000 potential investors (HNWI, FO, RIAs). Before that he invested at Ontario Teachers' Pension Plan. Cody built banking and payments systems at Interac, Moneris and TD Bank.",
+      "website": "https://www.avoutcapital.com",
+      "yc_url": "https://www.ycombinator.com/companies/avout",
+      "yc_batch": "Fall 2026",
+      "team_size": 2,
+      "stage": "Early",
+      "status": "Active",
+      "industries": [
+        "Fintech"
+      ],
+      "tags": [
+        "Fintech",
+        "Hard Tech",
+        "Hardware",
+        "Data Science",
+        "Lending"
+      ],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": false,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/05baf08f913ac1b26e529d99ba1ec594c8e02576.png",
       "sponsorship": null
     },
     {
@@ -8282,7 +8252,7 @@
       "yc_batch": "Winter 2024",
       "team_size": 4,
       "stage": "Early",
-      "status": "Active",
+      "status": "Inactive",
       "industries": [
         "Consumer",
         "Social"
@@ -9040,6 +9010,32 @@
       "sponsorship": null
     },
     {
+      "id": "yc-cesara",
+      "name": "Cesara",
+      "slug": "cesara",
+      "one_liner": "The world\u2019s first agentic revenue cycle firm for health systems.",
+      "long_description": "",
+      "website": "https://cesara.com",
+      "yc_url": "https://www.ycombinator.com/companies/cesara",
+      "yc_batch": "Fall 2026",
+      "team_size": 2,
+      "stage": "Early",
+      "status": "Active",
+      "industries": [
+        "Healthcare"
+      ],
+      "tags": [
+        "Healthcare",
+        "AI"
+      ],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": false,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/180f52381396ddece16d163f3ca2e8585f872871.png",
+      "sponsorship": null
+    },
+    {
       "id": "yc-withcharm",
       "name": "Charm",
       "slug": "withcharm",
@@ -9473,7 +9469,7 @@
       "id": "yc-computable",
       "name": "Computable",
       "slug": "computable",
-      "one_liner": "Derivatives Exchange for Compute",
+      "one_liner": "the matching engine for compute",
       "long_description": "",
       "website": "https://getcomputable.com",
       "yc_url": "https://www.ycombinator.com/companies/computable",
@@ -10500,7 +10496,7 @@
       "id": "yc-elimentary",
       "name": "Elimentary",
       "slug": "elimentary",
-      "one_liner": "AI agents that run middle and back office for private credit funds",
+      "one_liner": "Agents that run fund operations for private credit",
       "long_description": "Elimentary automates the recurring middle and back office work of private credit funds.\r\nEvery month, fund teams receive loan files, credit agreements, bank statements and servicer reports. Analysts spend hours turning these documents into usable data, checking borrower obligations, reconciling accounts and preparing reports across spreadsheets and email.\r\n\r\nElimentary brings this work into a coordinated team of AI agents. They standardize loan data, monitor covenants, reconcile financial records and prepare reporting for investors, fund administrators and other stakeholders.\r\n\r\nFor example, our reconciliation agents compare bank records with the fund administrator\u2019s records and prepare the reconciliation for the finance team to review. People retain final sign-off, helping funds handle more operational work without adding headcount at the same pace. ",
       "website": "https://www.elimentary.com",
       "yc_url": "https://www.ycombinator.com/companies/elimentary",
@@ -12030,7 +12026,7 @@
       "slug": "godpack",
       "one_liner": "The marketplace for internet culture.",
       "long_description": "",
-      "website": "http://godpack.com/",
+      "website": "http://godpack.com",
       "yc_url": "https://www.ycombinator.com/companies/godpack",
       "yc_batch": "Winter 2027",
       "team_size": 3,
@@ -12508,7 +12504,7 @@
       "id": "yc-hesper-ai",
       "name": "Hesper AI",
       "slug": "hesper-ai",
-      "one_liner": "AI Claims Investigator for Insurance",
+      "one_liner": "AI agents for Insurance Claims Investigation",
       "long_description": "Hesper AI builds AI agents that investigate P&C insurance claims end to end.\r\n\r\nHesper\u2019s agents read the claim file, detect tampered documents, verify facts, check coverage, flag inconsistencies, and produce an audit-ready case file in minutes, so insurers can check every claim. \r\n\r\nWe work with Claims and SIU orgs at Carriers, MGAs and TPAs,",
       "website": "https://gethesperai.com",
       "yc_url": "https://www.ycombinator.com/companies/hesper-ai",
@@ -12748,6 +12744,34 @@
       ],
       "is_hiring": false,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/99e371e9419459527ac037bfb6531a54c832d71b.png",
+      "sponsorship": null
+    },
+    {
+      "id": "yc-housewarming",
+      "name": "Housewarming",
+      "slug": "housewarming",
+      "one_liner": "Share casual moments with the people you care about",
+      "long_description": "Housewarming is social media and AI designed to bring you closer to your friends, not replace them or keep you isolated in an algorithm.\r\n\r\nWe've been building mega-viral consumer AI experiences since 2020. From the music discovery app Discz (1.5M users) to creative expression with Verse & Internet Bedroom (0-10 million users in 30 days, one of the fastest growing products of all-time) we like building at the frontier of technology in ways consumer truly love.\r\n\r\nHousewarming is our latest and most delightful product ever. Check it out, share moments with your friends, and let us know what you think :)",
+      "website": "https://housewarming.me",
+      "yc_url": "https://www.ycombinator.com/companies/housewarming",
+      "yc_batch": "Winter 2022",
+      "team_size": 4,
+      "stage": "Early",
+      "status": "Inactive",
+      "industries": [
+        "Consumer"
+      ],
+      "tags": [
+        "Consumer",
+        "Entertainment",
+        "Social",
+        "AI"
+      ],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": false,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/8dc18b30f3ba3c2ca49e86ec5e15296059e9d89f.png",
       "sponsorship": null
     },
     {
@@ -13168,7 +13192,7 @@
       "id": "yc-junction-bioscience",
       "name": "Junction Bioscience",
       "slug": "junction-bioscience",
-      "one_liner": "Industrializing structural biology: from months to minutes",
+      "one_liner": "Industrializing structural biology",
       "long_description": "Junction measures molecular structures with light, in water, at room temperature, in minutes instead of months. We're building the world's largest source of structural data for pharma, agtech, and AI.",
       "website": "https://www.junction.bio/",
       "yc_url": "https://www.ycombinator.com/companies/junction-bioscience",
@@ -13260,7 +13284,7 @@
       "website": "https://www.kanopy-ai.com/",
       "yc_url": "https://www.ycombinator.com/companies/kanopy",
       "yc_batch": "Fall 2026",
-      "team_size": 2,
+      "team_size": 3,
       "stage": "Early",
       "status": "Active",
       "industries": [
@@ -13688,31 +13712,31 @@
       "sponsorship": null
     },
     {
-      "id": "yc-letter-dev",
-      "name": "Letter",
-      "slug": "letter-dev",
-      "one_liner": "The coding agent and IDE for the agentic internet",
-      "long_description": "The Internet is changing. The median website visitor is no longer a human ... it's an agent. Letterpress-1 is the world's first coding agent built for the future of the agentic internet. First, it handles issues of the past: website expansion, SEO/GEO, de-anonymization, inbound conversion, etc. Then, it tackles the biggest problem of the future: evidence creation for agents. Letterpress-1 harnesses Letter, an infrastructure platform with DNS, servers, sandboxes, and databases. With over 100+ customers and thousands of pull requests, Letterpress-1 is slowly reshaping the Internet, sitemap by sitemap. ",
-      "website": "https://letter.dev",
-      "yc_url": "https://www.ycombinator.com/companies/letter-dev",
-      "yc_batch": "Fall 2026",
-      "team_size": 6,
+      "id": "yc-letterdrop",
+      "name": "Letterdrop",
+      "slug": "letterdrop",
+      "one_liner": "Get into the competitive deals you can't see",
+      "long_description": "If you beat your competitors in head to head bakeoffs, you should want to get into every active evaluation of them possible. Letterdrop makes that possible so you can sell customers on your better solution.",
+      "website": "https://letterdrop.com",
+      "yc_url": "https://www.ycombinator.com/companies/letterdrop",
+      "yc_batch": "Winter 2020",
+      "team_size": 10,
       "stage": "Early",
       "status": "Active",
       "industries": [
         "B2B",
-        "Engineering, Product and Design"
+        "Sales"
       ],
       "tags": [
-        "Developer Tools",
-        "SaaS",
-        "Web Development"
+        "Generative AI",
+        "Sales",
+        "Marketing"
       ],
       "locations": [
         "New York City, NY, USA"
       ],
       "is_hiring": false,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/52ab0840253398a6b68d120c27e1324adecaa262.png",
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/37e8e62d8a79db7c006e15d1cce3365c5fc7e469.png",
       "sponsorship": null
     },
     {
@@ -14012,8 +14036,8 @@
       "id": "yc-lume",
       "name": "Lume",
       "slug": "lume",
-      "one_liner": "",
-      "long_description": "Lume was a banking app for nurses with earned wage access, student loan refinancing, and travel nurse jobs. Acquired by Vivian Health (an NYSE: IAC company) in 2022.",
+      "one_liner": "Banking platform purpose-built for healthcare professionals.",
+      "long_description": "Lume is the banking platform purpose-built for healthcare professionals. We offer earned wage access, student loan refinancing, and a career marketplace to help them grow their careers and get more from every paycheck.\n\nLume was acquired by Vivian Health (an NASDAQ: IAC company) in September 2022.",
       "website": "https://www.uselume.com",
       "yc_url": "https://www.ycombinator.com/companies/lume",
       "yc_batch": "Summer 2020",
@@ -14024,6 +14048,7 @@
         "Healthcare"
       ],
       "tags": [
+        "Fintech",
         "Healthcare"
       ],
       "locations": [
@@ -14805,33 +14830,6 @@
       ],
       "is_hiring": false,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/79242638b23a78d632224e08f484f02f5318f098.png",
-      "sponsorship": null
-    },
-    {
-      "id": "yc-nala",
-      "name": "NALA",
-      "slug": "nala",
-      "one_liner": "Building Payments for the Next Billion.",
-      "long_description": "Story here: https://www.youtube.com/watch?v=FZfKgoseJ5E&t=1s\r\n\r\nWe have two products: \r\n1. Consumer Cross Border payments to Emerging Markets : nala.com\r\n2. Stablecoin Payment Rails for emerging markets: rafiki.com",
-      "website": "http://nala.com",
-      "yc_url": "https://www.ycombinator.com/companies/nala",
-      "yc_batch": "Winter 2019",
-      "team_size": 168,
-      "stage": "Growth",
-      "status": "Active",
-      "industries": [
-        "Fintech",
-        "Banking and Exchange"
-      ],
-      "tags": [
-        "Fintech",
-        "Payments"
-      ],
-      "locations": [
-        "New York City, NY, USA"
-      ],
-      "is_hiring": false,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/b88d5a316c1273387235d0b00032377e1df4b77f.png",
       "sponsorship": null
     },
     {
@@ -15659,6 +15657,29 @@
       ],
       "is_hiring": false,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/218a1e71ef58cf5c6cbd797a5c9a25f5b4525037.png",
+      "sponsorship": null
+    },
+    {
+      "id": "yc-operand",
+      "name": "Operand",
+      "slug": "operand",
+      "one_liner": "",
+      "long_description": "",
+      "website": "https://www.operand.com/",
+      "yc_url": "https://www.ycombinator.com/companies/operand",
+      "yc_batch": "Winter 2025",
+      "team_size": 8,
+      "stage": "Growth",
+      "status": "Active",
+      "industries": [
+        "B2B"
+      ],
+      "tags": [],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": false,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/71fe1332d7a40b37dc2c1b7c583a9aa7a2500fce.png",
       "sponsorship": null
     },
     {
@@ -16666,6 +16687,35 @@
       "sponsorship": null
     },
     {
+      "id": "yc-prohostai",
+      "name": "ProhostAI",
+      "slug": "prohostai",
+      "one_liner": "AI Property Manager for Airbnb & Short-Term Rental Hosts",
+      "long_description": "ProhostAI is building an AI Property Manager for short-term rental hosts on Airbnb and other platforms. Our team consists of an ex-Airbnb Staff Data Scientist and Dropbox Sr Software Engineer who are also Superhosts with 9 properties worth $15M making $1.5M/yr.",
+      "website": "https://www.prohost.ai/",
+      "yc_url": "https://www.ycombinator.com/companies/prohostai",
+      "yc_batch": "Summer 2024",
+      "team_size": 5,
+      "stage": "Early",
+      "status": "Active",
+      "industries": [
+        "B2B"
+      ],
+      "tags": [
+        "SaaS",
+        "B2B",
+        "Travel",
+        "AI",
+        "AI Assistant"
+      ],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": false,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/069321145273b85ba7d87787840c61562c041b8f.png",
+      "sponsorship": null
+    },
+    {
       "id": "yc-proof-trading",
       "name": "Proof Trading",
       "slug": "proof-trading",
@@ -17229,30 +17279,6 @@
       ],
       "is_hiring": false,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/2ee341b6668b147683ee3427bd13f6a3a34cb892.png",
-      "sponsorship": null
-    },
-    {
-      "id": "yc-retrofit",
-      "name": "Retrofit",
-      "slug": "retrofit",
-      "one_liner": "A vintage marketplace curated by AI",
-      "long_description": "Retrofit is reimagining the future of secondhand shopping.\u00a0We are a new vintage marketplace that uses AI agents to curate and personalize in-demand, trending inventory. We analyze social media trends, sales data, and personal style to find the best vintage pieces that fit an individual\u2019s unique taste, size, and budget.",
-      "website": "https://www.retrofit.shop/",
-      "yc_url": "https://www.ycombinator.com/companies/retrofit",
-      "yc_batch": "Winter 2025",
-      "team_size": 2,
-      "stage": "Early",
-      "status": "Active",
-      "industries": [
-        "Consumer",
-        "Apparel and Cosmetics"
-      ],
-      "tags": [],
-      "locations": [
-        "New York City, NY, USA"
-      ],
-      "is_hiring": false,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/ffa47e801d15b5397dd78718f7ca873d429e85a4.png",
       "sponsorship": null
     },
     {
@@ -18622,6 +18648,33 @@
       "sponsorship": null
     },
     {
+      "id": "yc-sureform",
+      "name": "Sureform",
+      "slug": "sureform",
+      "one_liner": "Real-world company data for frontier AI",
+      "long_description": "Sureform help companies monetize their internal operational data by turning it into training signal for frontier AI.",
+      "website": "https://www.sureformhq.com/",
+      "yc_url": "https://www.ycombinator.com/companies/sureform",
+      "yc_batch": "Spring 2025",
+      "team_size": 4,
+      "stage": "Early",
+      "status": "Active",
+      "industries": [
+        "B2B"
+      ],
+      "tags": [
+        "Marketplace",
+        "Data Labeling",
+        "AI"
+      ],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": false,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/aa0aa8a269ab91daa7f1007cbe3b7c767e28dc44.png",
+      "sponsorship": null
+    },
+    {
       "id": "yc-symphony",
       "name": "Symphony",
       "slug": "symphony",
@@ -18868,7 +18921,7 @@
       "id": "yc-useterse",
       "name": "Terse",
       "slug": "useterse",
-      "one_liner": "Durable state for AI agents",
+      "one_liner": "Open Source Infrastructure for Multiplayer AI",
       "long_description": "We build infrastructure to power agentic systems such as software factories, multiplayer agent frameworks and agent coordination.",
       "website": "https://www.useterse.ai/",
       "yc_url": "https://www.ycombinator.com/companies/useterse",
@@ -18976,8 +19029,8 @@
       "id": "yc-theo",
       "name": "Theo",
       "slug": "theo",
-      "one_liner": "The site-builder and engine that gets your business found. ",
-      "long_description": "Theo is an AI agent that builds your small business website in minutes, then works on it every week so customers find you, whether they search Google themselves or ask an AI. Theo studies your site, your market and your search data, picks what will win the next customer, and ships it: a page for what people are searching for, a post that answers their question, or the fix that was holding you back.",
+      "one_liner": "AI agent that gets small businesses found on Google and ChatGPT",
+      "long_description": "Theo is an AI agent that rebuilds a small business\u2019s website in minutes, then works on it every week so customers find it on Google and ChatGPT. Theo studies the site, the market and the search data, picks what will win the next customer, and ships it: a page for what people are searching for, a post that answers their question, or the fix that was holding the site back. Owners have been stuck between tools that leave them doing the work and agencies they can only afford in bursts. Theo does the work every week for one monthly fee.",
       "website": "https://theo.site/",
       "yc_url": "https://www.ycombinator.com/companies/theo",
       "yc_batch": "Fall 2026",
@@ -18989,6 +19042,8 @@
         "Marketing"
       ],
       "tags": [
+        "SaaS",
+        "Marketing",
         "SMB",
         "SEO",
         "AI"
@@ -19105,7 +19160,7 @@
       "id": "yc-tire-swing",
       "name": "Tire Swing",
       "slug": "tire-swing",
-      "one_liner": "Autonomous leasing and eligibility starting with affordable housing",
+      "one_liner": "AI Property Management starting with Affordable Housing",
       "long_description": "Tire Swing (YC F26) is an AI-powered leasing and eligibility platform for Multifamily rentals, starting with Affordable Housing. Tire Swing enables increased revenues through faster move-ins and decreased labor costs, which are especially high in Affordable Housing.\r\n\r\nWe signed five customers in the last 3 months growing from zero to 100k ARR. Two of these are among the largest affordable housing developers in the country, and we are actively rolling out to their combined 35k units. Upon fully ramping to all our customers, we would be at $1M ARR.\r\n\r\nTire Swing is co-founded by two college friends who were both Princeton CS engineers. Lucas drove $100M+ GTV through optimizing the home page of Instacart, Paul led cybersecurity investigations into attacks perpetrated by Russian and Chinese state actors.",
       "website": "https://gettireswing.com",
       "yc_url": "https://www.ycombinator.com/companies/tire-swing",
@@ -19571,35 +19626,6 @@
       "sponsorship": null
     },
     {
-      "id": "yc-understood-care",
-      "name": "Understood Care",
-      "slug": "understood-care",
-      "one_liner": "Healthcare personal assistants for Medicare patients.",
-      "long_description": "The American healthcare system is complicated. 88% of US adults cite difficulties navigating the healthcare system. \r\n\r\nThe good news is patient advocacy became a covered benefit by Medicare in 2024. \r\n\r\nUnderstood Care matches Medicare patients with a healthcare personal assistant (known as a Patient Advocate) at little to no cost to the patient. Patient Advocates help patients patients access care - finding resources, helping fill out paperwork, and much more. \r\n\r\nUnderstood Care uses AI and healthcare expertise to deliver the highest quality patient advocacy to the 68 million Medicare patients in the US. ",
-      "website": "https://understoodcare.com",
-      "yc_url": "https://www.ycombinator.com/companies/understood-care",
-      "yc_batch": "Summer 2024",
-      "team_size": 7,
-      "stage": "Early",
-      "status": "Active",
-      "industries": [
-        "Healthcare"
-      ],
-      "tags": [
-        "Health Tech",
-        "Healthcare",
-        "Health Insurance",
-        "AI",
-        "AI Assistant"
-      ],
-      "locations": [
-        "New York City, NY, USA"
-      ],
-      "is_hiring": false,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/895bc73d946362c90b0900dbf85005b76c9c34c9.png",
-      "sponsorship": null
-    },
-    {
       "id": "yc-unflow",
       "name": "Unflow",
       "slug": "unflow",
@@ -19763,8 +19789,8 @@
       "id": "yc-valctrl",
       "name": "ValCtrl",
       "slug": "valctrl",
-      "one_liner": "ValCtrl is building the only intelligent prediction market",
-      "long_description": "ValCtrl is building the intelligent prediction market: users type any public, resolvable belief about the future, ValCtrl structures it, prices it, and lets them trade it. Today\u2019s prediction markets only support pre-listed questions, leaving user beliefs fragmented across venues, contract wording, rules, and proxy markets. ValCtrl\u2019s world model maps typed beliefs to relevant market signals, evaluates basis risk, prices the claim, and moves toward model-priced liquidity where ValCtrl can take the other side with risk and compliance controls. We are starting from hard belief-to-market queries and building toward a market where anything that can be resolved can be priced.",
+      "one_liner": "A proprietary trading startup.",
+      "long_description": "",
       "website": "https://valctrl.com",
       "yc_url": "https://www.ycombinator.com/companies/valctrl",
       "yc_batch": "Spring 2026",
@@ -19910,32 +19936,6 @@
       ],
       "is_hiring": false,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/04042feea68cfa6b3181b5712c149970e24f178f.png",
-      "sponsorship": null
-    },
-    {
-      "id": "yc-verdant",
-      "name": "Verdant",
-      "slug": "verdant",
-      "one_liner": "AI Agents to Make Local Gov Efficient",
-      "long_description": "Verdant sells AI agents to local government to make them more efficient. We're starting with permitting, the highest-volume workflow in local government that requires judgment. \r\n\r\nMany startups fail to sell to government, but not us - we've processed 200+ applications and gone from 0 to 4 paid deployments across 4 states with an average close time of 4 weeks.",
-      "website": "https://www.verdantapp.com/",
-      "yc_url": "https://www.ycombinator.com/companies/verdant",
-      "yc_batch": "Summer 2026",
-      "team_size": 2,
-      "stage": "Early",
-      "status": "Active",
-      "industries": [
-        "Government"
-      ],
-      "tags": [
-        "GovTech",
-        "AI"
-      ],
-      "locations": [
-        "New York City, NY, USA"
-      ],
-      "is_hiring": false,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/4de79d62c0767417bcc285f4339875d51c92131b.png",
       "sponsorship": null
     },
     {
@@ -20923,6 +20923,32 @@
       ],
       "is_hiring": false,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/459d63741f9af0815baebb98ab6c243158d589c2.png",
+      "sponsorship": null
+    },
+    {
+      "id": "yc-tash",
+      "name": "tash",
+      "slug": "tash",
+      "one_liner": "The S&P of Trading Cards",
+      "long_description": "tash is building the investment platform for sports and trading cards. We create professionally constructed portfolios of iconic, investment-grade cards, giving investors exposure to the asset class without the hassle of selecting, buying, storing, and selling individual cards.\r\n\r\nTrading card investing remains fragmented, opaque, and difficult to access. tash is building the infrastructure to make the asset class simpler, more transparent, and professionally managed. We are currently pursuing SEC qualification to launch regulated investment offerings backed by trading cards.",
+      "website": "https://www.tradetash.com",
+      "yc_url": "https://www.ycombinator.com/companies/tash",
+      "yc_batch": "Summer 2026",
+      "team_size": 4,
+      "stage": "Early",
+      "status": "Active",
+      "industries": [
+        "Consumer"
+      ],
+      "tags": [
+        "Consumer",
+        "Investing"
+      ],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": false,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/8fc74afee1c19a4cdde9eb90d55141af2d3baba7.png",
       "sponsorship": null
     },
     {
