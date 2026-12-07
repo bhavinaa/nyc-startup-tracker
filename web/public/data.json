@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T19:51:51+00:00",
-  "company_count": 765,
+  "generated_at": "2026-12-07T20:24:32+00:00",
+  "company_count": 766,
   "companies": [
     {
       "id": "yc-222",
@@ -86,6 +86,30 @@
       ],
       "is_hiring": true,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/0b9732a89bf577bd80a0c7d0b377bd35fcce86ce.png",
+      "sponsorship": null
+    },
+    {
+      "id": "yc-agentphone",
+      "name": "AgentPhone",
+      "slug": "agentphone",
+      "one_liner": "Phone Numbers for AI Agents",
+      "long_description": "The $2T global telecom industry was built for humans. Agents can't act in the real world today because without a phone number, they lack identity. AgentPhone gives every AI agent its own phone number to reach people and businesses through messages and calls.",
+      "website": "https://agentphone.ai/",
+      "yc_url": "https://www.ycombinator.com/companies/agentphone",
+      "yc_batch": "Spring 2026",
+      "team_size": 2,
+      "stage": "Early",
+      "status": "Active",
+      "industries": [
+        "B2B",
+        "Infrastructure"
+      ],
+      "tags": [],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": true,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/3cd0619758d7e852f6674fba763a0d1167fa4a69.png",
       "sponsorship": null
     },
     {
@@ -175,19 +199,24 @@
       "id": "yc-ambral",
       "name": "Ambral",
       "slug": "ambral",
-      "one_liner": "AI for account management and customer success",
-      "long_description": "AI for account management and customer success. Ambral has already been used to drive hundreds of millions of dollars in attributable expansion revenue at multi-billion dollar enterprises and top scale-ups.\r\n\r\nAmbral synthesizes signals from all customer activity and interactions into AI-powered models of every account. It pinpoints who needs attention and why, and autonomously takes the best next action to drive expansions, prevent churn, and ensure no customer slips through the cracks. \r\n\r\nTeam: \r\nSam (CEO): 2x founder. Led AI at Everlywell and early PM at Wonder (now valued at $7bn). Lived the pain of losing customer intimacy at scale and is obsessed with solving it. \r\n\r\nJack (CTO): Ex-SpaceX Flight Software Special Projects, where he developed telemetry routing and analysis systems for the some of most complex machines ever created. He\u2019s now doing the same for the complexities of customer relationships. ",
+      "one_liner": "Evaluate, fine-tune, and serve AI models on your workloads.",
+      "long_description": "Your AI agents should work better and cost less. Ambral finds where they fail in production, optimizes their performance, then moves each task to the fastest, cheapest model that meets your quality bar. Where it pays off, we train specialist models on your own work.\r\n\r\nIt takes one line of code to connect, and multi-billion dollar enterprises have used Ambral to reduce inference costs by over 70% while improving their performance.\r\n\r\nTeam: \r\nSam (CEO): 2x founder. Led AI at Everly Health and early PM at Wonder (now valued at $9bn). \r\n\r\nJack (CTO): Ex-SpaceX Flight Software Special Projects.",
       "website": "https://www.ambral.com/",
       "yc_url": "https://www.ycombinator.com/companies/ambral",
       "yc_batch": "Summer 2025",
-      "team_size": 4,
+      "team_size": 5,
       "stage": "Early",
       "status": "Active",
       "industries": [
         "B2B",
-        "Sales"
+        "Engineering, Product and Design"
       ],
-      "tags": [],
+      "tags": [
+        "Developer Tools",
+        "Machine Learning",
+        "Open Source",
+        "AI"
+      ],
       "locations": [
         "New York City, NY, USA"
       ],
@@ -305,34 +334,6 @@
       ],
       "is_hiring": true,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/094fed16cd3ee4ccf1b1e4019332a813d1993a7f.png",
-      "sponsorship": null
-    },
-    {
-      "id": "yc-arlo-industries",
-      "name": "Arlo Industries",
-      "slug": "arlo-industries",
-      "one_liner": "Track drones and missiles without radars - Accurate, Passive, Scalable",
-      "long_description": "Arlo Industries is building a network of sensors that precisely tracks stealthy drones and aerial threats better than radars.\r\n\r\nThis capability does not exist yet because traditional radars are built on past war doctrines designed to protect single, centralised assets. Modern warfare, however, demands wide-area, persistent coverage that is both passive and economically scalable. By utilising a mesh architecture, Arlo Industries unlocks unprecedented asymmetric economics. The network is fundamentally built to scale: the cost of adding sensors grows linearly, but the tracking accuracy increases exponentially, delivering highly resilient, persistent coverage for a fraction of the cost of legacy systems.\r\n\r\nDeo founded Arlo Industries after spending over 6 years in the Israeli defence ecosystem, where he lived through multiple conflicts and experienced the Iron Dome and other systems in action against ICBMs and the infamous Shahed drones. Learning exactly how these defence systems could be improved after a Shahed exploded close to his apartment, he built Arlo Industries around the core philosophy that conflict should be concise & precise.\r\n\r\nThe people behind Arlo1 includes a PhD in drones and autonomy and military experts.\r\n\r\nArlo Industries has actively showcased this technology directly to Ukrainian militaries on the frontlines, as well as to operators across Europe and the USA.",
-      "website": "https://arlo1.com/",
-      "yc_url": "https://www.ycombinator.com/companies/arlo-industries",
-      "yc_batch": "Spring 2026",
-      "team_size": 3,
-      "stage": "Early",
-      "status": "Active",
-      "industries": [
-        "Industrials",
-        "Defense"
-      ],
-      "tags": [
-        "Hard Tech",
-        "Hardware",
-        "Defense"
-      ],
-      "locations": [
-        "New York City, NY, USA"
-      ],
-      "is_hiring": true,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/9516f2cea09963c1b9ba307c35589a5d194c61c0.png",
       "sponsorship": null
     },
     {
@@ -841,35 +842,6 @@
       ],
       "is_hiring": true,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/b5efb6e4dabd2976ede40db2ef12a87efce69aa3.png",
-      "sponsorship": null
-    },
-    {
-      "id": "yc-bravi",
-      "name": "Bravi",
-      "slug": "bravi",
-      "one_liner": "AI operating system for home improvement manufacturers",
-      "long_description": "Bravi helps manufacturers of windows, doors, and other home improvement products turn fragmented technical and commercial data into tools their teams can use instantly. \r\n\r\nOur AI platform helps sales, customer service, and field teams answer technical questions, configure complex products, generate quotes, and retrieve order information by connecting to existing documentation, catalogs, ERP, CRM, and pricing systems.\r\n\r\nBravi is already live with leading installers and manufacturers across Europe and the US, turning missed demand into revenue.",
-      "website": "https://www.bravi.app/",
-      "yc_url": "https://www.ycombinator.com/companies/bravi",
-      "yc_batch": "Fall 2025",
-      "team_size": 8,
-      "stage": "Early",
-      "status": "Active",
-      "industries": [
-        "B2B"
-      ],
-      "tags": [
-        "B2B",
-        "Manufacturing",
-        "Automation",
-        "Home Services",
-        "AI Assistant"
-      ],
-      "locations": [
-        "New York City, NY, USA"
-      ],
-      "is_hiring": true,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/293f67239064e77044472c7d1555aed47f6899c7.png",
       "sponsorship": null
     },
     {
@@ -1564,34 +1536,6 @@
       "sponsorship": null
     },
     {
-      "id": "yc-cotera",
-      "name": "Cotera",
-      "slug": "cotera",
-      "one_liner": "The fastest way to build an AI agent",
-      "long_description": "Cotera is an AI agent platform that connects directly to your data warehouse and APIs, enabling businesses to build agents that take actions across their systems. With built-in tools, a visual workflow editor, and fine-grained control, teams can deploy agents at scale for use cases like intelligent ticket routing, voice-of-customer analysis, and proactive customer health monitoring.",
-      "website": "https://cotera.co",
-      "yc_url": "https://www.ycombinator.com/companies/cotera",
-      "yc_batch": "Winter 2022",
-      "team_size": 8,
-      "stage": "Early",
-      "status": "Active",
-      "industries": [
-        "B2B",
-        "Analytics"
-      ],
-      "tags": [
-        "Analytics",
-        "Marketing",
-        "AI"
-      ],
-      "locations": [
-        "New York City, NY, USA"
-      ],
-      "is_hiring": true,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/6da86c6270a952e3754642d98f2af8c61324b171.png",
-      "sponsorship": null
-    },
-    {
       "id": "yc-cova",
       "name": "Cova",
       "slug": "cova",
@@ -1615,7 +1559,7 @@
         "New York City, NY, USA"
       ],
       "is_hiring": true,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/a88cf729487706988d23e57fa307a54ba446b835.png",
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/f5957b2978f1b449f3a1df378e82a5b36cad3c98.png",
       "sponsorship": null
     },
     {
@@ -2206,30 +2150,6 @@
       "sponsorship": null
     },
     {
-      "id": "yc-fernstone",
-      "name": "Fernstone",
-      "slug": "fernstone",
-      "one_liner": "AI-native insurance brokerage. ",
-      "long_description": "Fernstone is an AI-native insurance brokerage: we combine AI with licensed brokers to obtain complex insurance faster, and at better terms. Today, we manage risk for 500+ businesses in construction, security, and the trades. ",
-      "website": "https://www.fernstone.com",
-      "yc_url": "https://www.ycombinator.com/companies/fernstone",
-      "yc_batch": "Fall 2025",
-      "team_size": 5,
-      "stage": "Early",
-      "status": "Active",
-      "industries": [
-        "Fintech",
-        "Insurance"
-      ],
-      "tags": [],
-      "locations": [
-        "New York City, NY, USA"
-      ],
-      "is_hiring": true,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/2529eaf040180126a595ccd660f42824d36e2dae.png",
-      "sponsorship": null
-    },
-    {
       "id": "yc-finosu",
       "name": "Finosu",
       "slug": "finosu",
@@ -2381,7 +2301,7 @@
       "website": "https://www.forgehq.com/",
       "yc_url": "https://www.ycombinator.com/companies/forge",
       "yc_batch": "Winter 2024",
-      "team_size": 7,
+      "team_size": 10,
       "stage": "Early",
       "status": "Active",
       "industries": [
@@ -2728,35 +2648,6 @@
       ],
       "is_hiring": true,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/b27383428d763a236956940e76e892fc851162b4.png",
-      "sponsorship": null
-    },
-    {
-      "id": "yc-guac",
-      "name": "Guac",
-      "slug": "guac",
-      "one_liner": "AI-powered forecasting & replenishment for grocery",
-      "long_description": "Guac accurately forecasts grocery demand to help supermarkets order and produce the right amount of inventory \u2014 reducing food waste and increasing availability.",
-      "website": "https://www.guac.com/",
-      "yc_url": "https://www.ycombinator.com/companies/guac",
-      "yc_batch": "Summer 2023",
-      "team_size": 7,
-      "stage": "Early",
-      "status": "Active",
-      "industries": [
-        "B2B",
-        "Supply Chain and Logistics"
-      ],
-      "tags": [
-        "Grocery",
-        "Machine Learning",
-        "Climate",
-        "Supply Chain"
-      ],
-      "locations": [
-        "New York City, NY, USA"
-      ],
-      "is_hiring": true,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/3ffff2e450f7c22939b75b50d62a49acbce05716.png",
       "sponsorship": null
     },
     {
@@ -3194,36 +3085,6 @@
       "sponsorship": null
     },
     {
-      "id": "yc-kilvin",
-      "name": "Kilvin",
-      "slug": "kilvin",
-      "one_liner": "Custom software for your business",
-      "long_description": "Kilvin is an AI-native agency that builds custom software solutions for non-technical teams.\r\n\r\nWith AI, the future of software is democratized. Every team deserves tools built exactly for them, not off-the-shelf SaaS products they need to adapt to. Kilvin makes it a reality, delivering a private, secure workspace of custom applications, built around your workflows and ready in days, not months.\r\n\r\nNo engineers needed on your side. Just software that fits exactly how you work.",
-      "website": "https://www.kilvin.ai",
-      "yc_url": "https://www.ycombinator.com/companies/kilvin",
-      "yc_batch": "Fall 2024",
-      "team_size": 3,
-      "stage": "Early",
-      "status": "Active",
-      "industries": [
-        "B2B",
-        "Engineering, Product and Design"
-      ],
-      "tags": [
-        "Developer Tools",
-        "Productivity",
-        "Data Engineering",
-        "Automation",
-        "AI"
-      ],
-      "locations": [
-        "New York City, NY, USA"
-      ],
-      "is_hiring": true,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/b8aa78b8b96db85bb2ce800dc4eae6fc788564af.png",
-      "sponsorship": null
-    },
-    {
       "id": "yc-kingdom",
       "name": "Kingdom",
       "slug": "kingdom",
@@ -3653,6 +3514,34 @@
       "sponsorship": null
     },
     {
+      "id": "yc-mednet",
+      "name": "Mednet",
+      "slug": "mednet",
+      "one_liner": "Mednet helps doctors answer their toughest clinical questions \u2014\u2026",
+      "long_description": "Mednet helps doctors answer their toughest clinical questions \u2014 blending AI, medical literature, and real-world physician expertise. Co-founded by siblings Samir Housri and Dr. Nadine Housri while navigating their father's cancer treatment, Mednet was created to capture the undocumented clinical knowledge that makes the difference in patient care. Today, over 40,000 US physicians use Mednet to navigate complex cases, make better-informed decisions, and shape industry innovation \u2014 ensuring that every patient benefits from the collective expertise of the medical community",
+      "website": "https://www.themednet.org",
+      "yc_url": "https://www.ycombinator.com/companies/mednet",
+      "yc_batch": "Winter 2017",
+      "team_size": 35,
+      "stage": "Growth",
+      "status": "Active",
+      "industries": [
+        "Healthcare",
+        "Healthcare IT"
+      ],
+      "tags": [
+        "Health Tech",
+        "Healthcare",
+        "Social Network"
+      ],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": true,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/0f87063bea379185eb403bf77343185532b0b26a.png",
+      "sponsorship": null
+    },
+    {
       "id": "yc-metal",
       "name": "Metal",
       "slug": "metal",
@@ -3740,7 +3629,7 @@
       "id": "yc-morphoai",
       "name": "MorphoAI",
       "slug": "morphoai",
-      "one_liner": "Software tool for designing robots and machines ",
+      "one_liner": "Hardware foundation models to invent new mechanical products",
       "long_description": "MorphoAI builds hardware foundation models for mechanical engineering. Our GPU-accelerated design models that let engineers generate and explore hundreds of complete mechanical assembly designs in minutes, accelerating the invention of new hardware. Our models learns from a company\u2019s prior CAD designs and generate editable assemblies from engineering requirements, incorporating standard and custom components and manufacturing constraints. This enables companies to design and ship the next generation of their hardware faster and better than competition.\r\n\r\nThe models can generate assemblies with up to 500 parts in minutes, including a full bill of materials. Engineers can explore 100s of design options at the beginning of a project and refine and validate the outputs within their existing CAD.\r\n\r\nMorphoAI\u2019s technology builds on research conducted by its team at MIT and Harvard, with support from ARIA, the UK\u2019s Advanced Research and Invention Agency with a GBP 2.5M grant. Its customer list includes companies like ABB and other large OEMs in robotics and automation, electric, power and grid, consumer electronics, and industrial equipment. \r\n\r\nAyna and Andy, the co-founders, met during their time at Harvard and started this in 2024. Our founding team is built of a prof. of ECE and robotics at Carnegie Mellon, Forbes u30 serial hardware entrepreneur, and an ex. Amazon Robotics scientist. Between them, they have written 65+ papers on algorithms for hardware design during their PhDs at Harvard and MIT. The team at large holds PhDs from Imperial, TU Wein, UCL and has worked across computational geometry, computer vision, ML, optimization, simulation, and the CAD space.\r\n",
       "website": "https://morpho.ai/",
       "yc_url": "https://www.ycombinator.com/companies/morphoai",
@@ -4866,7 +4755,7 @@
       "name": "Reality Defender",
       "slug": "reality-defender",
       "one_liner": "Enterprise Deepfake Detection",
-      "long_description": "Reality Defender is the market leader in deepfake detection, protecting enterprises and governments from realtime deepfake and agentic fraud. Sign up for free access at https://www.realitydefender.com/api\r\n\r\nWebsite: www.realitydefender.com\r\nContact: ask@realitydefender.com\r\nYC AMA: https://news.ycombinator.com/item?id=30766050\r\n\r\nAwards:\r\n2025 - Gartner: Recognized as Market Leader in Deepfake Detection\r\n2025 - JPMorgan: Inducted into Hall of Innovation\r\n2025 - World Economic Forum: Named Technology Pioneer\r\n2025 - USA DIU + Japan MOD: 1st Place \"Global Innovation Challenge\"\r\n2024 - RSA Conference: 1st Place \u201cMost Innovative Startup\u201d\r\n2024 - SINET16 Innovator Award\r\n2023 - SXSW 1st Place \"Artificial Intelligence, Voice, & Robotics Technologies\"",
+      "long_description": "Reality Defender is the market leader in deepfake detection, protecting enterprises and governments from realtime deepfake and agentic fraud. Sign up for free access at https://www.realitydefender.com/api\r\n\r\nWebsite: www.realitydefender.com\r\nContact: ask@realitydefender.com\r\nYC AMA: https://news.ycombinator.com/item?id=30766050\r\n\r\nAwards:\r\n2026 - Gartner Emerging Market Quadrant: Recognized as the top vendor for Deepfake Detection\r\n2025 - Gartner: Recognized as the Market Leader in Deepfake Detection\r\n2025 - JPMorgan: Inducted into Hall of Innovation\r\n2025 - World Economic Forum: Named Technology Pioneer\r\n2025 - USA DIU + Japan MOD: 1st Place \"Global Innovation Challenge\"\r\n2024 - RSA Conference: 1st Place \u201cMost Innovative Startup\u201d\r\n2024 - SINET16 Innovator Award\r\n2023 - SXSW 1st Place \"Artificial Intelligence, Voice, & Robotics Technologies\"",
       "website": "http://www.realitydefender.com",
       "yc_url": "https://www.ycombinator.com/companies/reality-defender",
       "yc_batch": "Winter 2022",
@@ -5049,30 +4938,6 @@
       "sponsorship": null
     },
     {
-      "id": "yc-robby",
-      "name": "Robby",
-      "slug": "robby",
-      "one_liner": "AI agents that grow revenue for home services businesses",
-      "long_description": "Robby is an AI growth engine for home services businesses that uncovers revenue opportunities and collects additional data from every technician visit. Our AI combines customer and third party data to generate dozens of new leads every day, and then arms the technicians with talking points to increase close rates, giving GMs a single command center to manage and drive revenue. We have several paying customers that are each uncovering 6 figures in additional revenue opportunities every week. On our first day of launch, we helped close $40k in new business within an hour.\r\n\r\nOur team has spent the last few months riding along with dozens of technicians and shadowing every position in the office to best understand the industry. We're also studying for the EPA 608 exam to become certified technicians ourselves.\r\n\r\nVineet and Feroze have both built critical products and infra at prominent startups (Ironclad, Porter, Affinity, Uber, Cloud Health Systems). Joe previously consulted PE firms on software acquisitions and led home services growth projects at Bain. We all met at Harvard Business School, and dropped out to work on Robby full-time.",
-      "website": "https://tryrobby.com",
-      "yc_url": "https://www.ycombinator.com/companies/robby",
-      "yc_batch": "Winter 2026",
-      "team_size": 3,
-      "stage": "Early",
-      "status": "Active",
-      "industries": [
-        "B2B",
-        "Productivity"
-      ],
-      "tags": [],
-      "locations": [
-        "New York City, NY, USA"
-      ],
-      "is_hiring": true,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/19d0e4c250082b6d92fda2c96cf3af7a535c03a5.png",
-      "sponsorship": null
-    },
-    {
       "id": "yc-rollstack-2",
       "name": "Rollstack",
       "slug": "rollstack-2",
@@ -5156,34 +5021,6 @@
       ],
       "is_hiring": true,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/854d5ebc9419a8974e7acf5bf13e395923c740a6.png",
-      "sponsorship": null
-    },
-    {
-      "id": "yc-rutter",
-      "name": "Rutter",
-      "slug": "rutter",
-      "one_liner": "The Unified API for Business Financial Data",
-      "long_description": "Rutter is the unified API infrastructure powering the next generation of B2B fintech. We help tech-forward companies build seamlessly integrated financial products by connecting to their customers' systems of record, from accounting platforms to e-commerce systems.\r\n\r\nThe financial operations landscape is fragmented across hundreds of platforms (QuickBooks, NetSuite, Shopify, Stripe, etc.). Without Rutter, companies must spend thousands of engineering hours building and maintaining these critical integrations.\r\n\r\nOur Universal API provides the same level of granularity as direct integrations while using a single, consistent schema. This enables our customers to build end-to-end workflows for financial planning, lending, expense management, AP/AR automation, and more, in days, not months.\r\n\r\nLeading fintechs like Mercury, Airwallex, and Orb trust Rutter to power their integrated financial solutions.\r\n\r\nLearn more: https://www.rutter.com/",
-      "website": "https://rutter.com",
-      "yc_url": "https://www.ycombinator.com/companies/rutter",
-      "yc_batch": "Summer 2019",
-      "team_size": 24,
-      "stage": "Growth",
-      "status": "Active",
-      "industries": [
-        "B2B",
-        "Engineering, Product and Design"
-      ],
-      "tags": [
-        "Developer Tools",
-        "Fintech",
-        "B2B"
-      ],
-      "locations": [
-        "New York City, NY, USA"
-      ],
-      "is_hiring": true,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/58546f561c6a3cd285083ee0d5e1c3c9c285fcb2.png",
       "sponsorship": null
     },
     {
@@ -6021,7 +5858,7 @@
       "name": "Tracecat",
       "slug": "tracecat",
       "one_liner": "Open-source agentic security automation platform",
-      "long_description": "Tracecat helps AI-native security teams build agents and automate work. All-in-one platform with agents, skills, prompt-to-workflows, and case management. Scale cyber defense with agents you own.\r\n\r\nOpen source and community-driven at it's core: https://github.com/TracecatHQ/tracecat",
+      "long_description": "Tracecat is the open-source security automation platform. Build agents, automate workflows, and manage cases to scale cyber defense. Self-host today with your own LLMs.\r\n\r\nhttps://github.com/TracecatHQ/tracecat",
       "website": "https://tracecat.com",
       "yc_url": "https://www.ycombinator.com/companies/tracecat",
       "yc_batch": "Winter 2024",
@@ -6142,7 +5979,7 @@
       "website": "https://truebiz.io/",
       "yc_url": "https://www.ycombinator.com/companies/truebiz",
       "yc_batch": "Summer 2022",
-      "team_size": 6,
+      "team_size": 13,
       "stage": "Early",
       "status": "Active",
       "industries": [
@@ -6528,7 +6365,7 @@
       "slug": "youshift",
       "one_liner": "The OS for hospital workforce management",
       "long_description": "YouShift uses AI to automate hospital shift scheduling, replacing legacy software and eliminating the need for full-time schedulers. And scheduling is just the beginning \u2014 we're building the future of healthcare workforce management.",
-      "website": "https://www.you-shift.com/",
+      "website": "https://www.youshift.com/",
       "yc_url": "https://www.ycombinator.com/companies/youshift",
       "yc_batch": "Winter 2025",
       "team_size": 10,
@@ -6549,7 +6386,7 @@
         "New York City, NY, USA"
       ],
       "is_hiring": true,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/5a22f1efd256331a2e5ea299a5c6ecd931817254.png",
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/33c71c0b4529c06733661f59a368d4bdf8b58e60.png",
       "sponsorship": null
     },
     {
@@ -7562,6 +7399,34 @@
       "sponsorship": null
     },
     {
+      "id": "yc-arlo-industries",
+      "name": "Arlo Industries",
+      "slug": "arlo-industries",
+      "one_liner": "Track drones and missiles without radars - Accurate, Passive, Scalable",
+      "long_description": "Arlo Industries is building a network of sensors that precisely tracks stealthy drones and aerial threats better than radars.\r\n\r\nThis capability does not exist yet because traditional radars are built on past war doctrines designed to protect single, centralised assets. Modern warfare, however, demands wide-area, persistent coverage that is both passive and economically scalable. By utilising a mesh architecture, Arlo Industries unlocks unprecedented asymmetric economics. The network is fundamentally built to scale: the cost of adding sensors grows linearly, but the tracking accuracy increases exponentially, delivering highly resilient, persistent coverage for a fraction of the cost of legacy systems.\r\n\r\nDeo founded Arlo Industries after spending over 6 years in the Israeli defence ecosystem, where he lived through multiple conflicts and experienced the Iron Dome and other systems in action against ICBMs and the infamous Shahed drones. Learning exactly how these defence systems could be improved after a Shahed exploded close to his apartment, he built Arlo Industries around the core philosophy that conflict should be concise & precise.\r\n\r\nThe people behind Arlo1 includes a PhD in drones and autonomy and military experts.\r\n\r\nArlo Industries has actively showcased this technology directly to Ukrainian militaries on the frontlines, as well as to operators across Europe and the USA.",
+      "website": "https://arlo1.com/",
+      "yc_url": "https://www.ycombinator.com/companies/arlo-industries",
+      "yc_batch": "Spring 2026",
+      "team_size": 3,
+      "stage": "Early",
+      "status": "Active",
+      "industries": [
+        "Industrials",
+        "Defense"
+      ],
+      "tags": [
+        "Hard Tech",
+        "Hardware",
+        "Defense"
+      ],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": false,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/9516f2cea09963c1b9ba307c35589a5d194c61c0.png",
+      "sponsorship": null
+    },
+    {
       "id": "yc-arthena",
       "name": "Arthena",
       "slug": "arthena",
@@ -7673,8 +7538,8 @@
       "id": "yc-withasync",
       "name": "Async",
       "slug": "withasync",
-      "one_liner": "AI agents that run businesses",
-      "long_description": "Async builds AI agents that run businesses.",
+      "one_liner": "",
+      "long_description": "",
       "website": "https://withasync.com",
       "yc_url": "https://www.ycombinator.com/companies/withasync",
       "yc_batch": "Summer 2026",
@@ -7685,8 +7550,7 @@
         "B2B"
       ],
       "tags": [
-        "B2B",
-        "AI"
+        "B2B"
       ],
       "locations": [
         "New York City, NY, USA"
@@ -8189,12 +8053,12 @@
       "id": "yc-bidflow",
       "name": "Bidflow",
       "slug": "bidflow",
-      "one_liner": "Revolutionizing the Construction Industry",
+      "one_liner": "Revolutionizing the Electrification Buildout",
       "long_description": "More coming soon...",
       "website": "https://usebidflow.com",
       "yc_url": "https://www.ycombinator.com/companies/bidflow",
-      "yc_batch": "Winter 2026",
-      "team_size": 2,
+      "yc_batch": "Summer 2025",
+      "team_size": 1,
       "stage": "Early",
       "status": "Active",
       "industries": [
@@ -8432,6 +8296,35 @@
       ],
       "is_hiring": false,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/a1940cbdacec83b1df06f778aab51ef87295bad3.png",
+      "sponsorship": null
+    },
+    {
+      "id": "yc-bravi",
+      "name": "Bravi",
+      "slug": "bravi",
+      "one_liner": "AI operating system for home improvement manufacturers",
+      "long_description": "Bravi helps manufacturers of windows, doors, and other home improvement products turn fragmented technical and commercial data into tools their teams can use instantly. \r\n\r\nOur AI platform helps sales, customer service, and field teams answer technical questions, configure complex products, generate quotes, and retrieve order information by connecting to existing documentation, catalogs, ERP, CRM, and pricing systems.\r\n\r\nBravi is already live with leading installers and manufacturers across Europe and the US, turning missed demand into revenue.",
+      "website": "https://www.bravi.app/",
+      "yc_url": "https://www.ycombinator.com/companies/bravi",
+      "yc_batch": "Fall 2025",
+      "team_size": 8,
+      "stage": "Early",
+      "status": "Active",
+      "industries": [
+        "B2B"
+      ],
+      "tags": [
+        "B2B",
+        "Manufacturing",
+        "Automation",
+        "Home Services",
+        "AI Assistant"
+      ],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": false,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/293f67239064e77044472c7d1555aed47f6899c7.png",
       "sponsorship": null
     },
     {
@@ -8969,7 +8862,7 @@
       "yc_batch": "Winter 2022",
       "team_size": 4,
       "stage": "Early",
-      "status": "Active",
+      "status": "Acquired",
       "industries": [
         "B2B",
         "Infrastructure"
@@ -9013,7 +8906,7 @@
       "id": "yc-cesara",
       "name": "Cesara",
       "slug": "cesara",
-      "one_liner": "The world\u2019s first agentic revenue cycle firm for health systems.",
+      "one_liner": "The world\u2019s first agentic trust layer for health systems.",
       "long_description": "",
       "website": "https://cesara.com",
       "yc_url": "https://www.ycombinator.com/companies/cesara",
@@ -9664,6 +9557,34 @@
       ],
       "is_hiring": false,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/669230895e9a350309e4b696d01d846593838da1.png",
+      "sponsorship": null
+    },
+    {
+      "id": "yc-cotera",
+      "name": "Cotera",
+      "slug": "cotera",
+      "one_liner": "The fastest way to build an AI agent",
+      "long_description": "Cotera is an AI agent platform that connects directly to your data warehouse and APIs, enabling businesses to build agents that take actions across their systems. With built-in tools, a visual workflow editor, and fine-grained control, teams can deploy agents at scale for use cases like intelligent ticket routing, voice-of-customer analysis, and proactive customer health monitoring.",
+      "website": "https://cotera.co",
+      "yc_url": "https://www.ycombinator.com/companies/cotera",
+      "yc_batch": "Winter 2022",
+      "team_size": 8,
+      "stage": "Early",
+      "status": "Active",
+      "industries": [
+        "B2B",
+        "Analytics"
+      ],
+      "tags": [
+        "Analytics",
+        "Marketing",
+        "AI"
+      ],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": false,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/6da86c6270a952e3754642d98f2af8c61324b171.png",
       "sponsorship": null
     },
     {
@@ -10964,6 +10885,30 @@
       "sponsorship": null
     },
     {
+      "id": "yc-fernstone",
+      "name": "Fernstone",
+      "slug": "fernstone",
+      "one_liner": "AI-native insurance brokerage. ",
+      "long_description": "Fernstone is an AI-native insurance brokerage: we combine AI with licensed brokers to obtain complex insurance faster, and at better terms. Today, we manage risk for 500+ businesses in construction, security, and the trades. ",
+      "website": "https://www.fernstone.com",
+      "yc_url": "https://www.ycombinator.com/companies/fernstone",
+      "yc_batch": "Fall 2025",
+      "team_size": 5,
+      "stage": "Early",
+      "status": "Active",
+      "industries": [
+        "Fintech",
+        "Insurance"
+      ],
+      "tags": [],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": false,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/2529eaf040180126a595ccd660f42824d36e2dae.png",
+      "sponsorship": null
+    },
+    {
       "id": "yc-fiber-ai",
       "name": "Fiber AI",
       "slug": "fiber-ai",
@@ -10996,12 +10941,12 @@
       "id": "yc-financial-datasets",
       "name": "Financial Datasets",
       "slug": "financial-datasets",
-      "one_liner": "Connect your agents to the stock market ",
+      "one_liner": "Connect your agent to the stock market ",
       "long_description": "Financial Datasets is an applied AI research lab building search and data infrastructure for agents, starting with financial markets.\r\n\r\nWe turn filings, company disclosures, and market data into structured, searchable information - helping agents find relevant facts, answer financial questions, and monitor markets in real time.\r\n\r\nFor 40 years, market data was built for people reading screens. We're rebuilding it for agents that research every company, all day, across the world.",
       "website": "https://financialdatasets.ai/",
       "yc_url": "https://www.ycombinator.com/companies/financial-datasets",
       "yc_batch": "Summer 2026",
-      "team_size": 1,
+      "team_size": null,
       "stage": "Early",
       "status": "Active",
       "industries": [
@@ -12024,7 +11969,7 @@
       "id": "yc-godpack",
       "name": "Godpack",
       "slug": "godpack",
-      "one_liner": "The marketplace for internet culture.",
+      "one_liner": "Internet money.",
       "long_description": "",
       "website": "http://godpack.com",
       "yc_url": "https://www.ycombinator.com/companies/godpack",
@@ -12036,9 +11981,7 @@
         "Consumer"
       ],
       "tags": [
-        "Marketplace",
-        "Consumer",
-        "Trading"
+        "Consumer"
       ],
       "locations": [
         "New York City, NY, USA"
@@ -12130,6 +12073,35 @@
       ],
       "is_hiring": false,
       "logo_url": "/company/thumb/missing.png",
+      "sponsorship": null
+    },
+    {
+      "id": "yc-guac",
+      "name": "Guac",
+      "slug": "guac",
+      "one_liner": "AI-powered forecasting & replenishment for grocery",
+      "long_description": "Guac accurately forecasts grocery demand to help supermarkets order and produce the right amount of inventory \u2014 reducing food waste and increasing availability.",
+      "website": "https://www.guac.com/",
+      "yc_url": "https://www.ycombinator.com/companies/guac",
+      "yc_batch": "Summer 2023",
+      "team_size": 7,
+      "stage": "Early",
+      "status": "Active",
+      "industries": [
+        "B2B",
+        "Supply Chain and Logistics"
+      ],
+      "tags": [
+        "Grocery",
+        "Machine Learning",
+        "Climate",
+        "Supply Chain"
+      ],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": false,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/3ffff2e450f7c22939b75b50d62a49acbce05716.png",
       "sponsorship": null
     },
     {
@@ -12358,30 +12330,6 @@
       ],
       "is_hiring": false,
       "logo_url": "/company/thumb/missing.png",
-      "sponsorship": null
-    },
-    {
-      "id": "yc-hegel-ai",
-      "name": "Hegel AI",
-      "slug": "hegel-ai",
-      "one_liner": "Open source tools for developing generative AI applications",
-      "long_description": "We build tools for developing applications with generative AI models. Whether you are using LLMs, vector databases, and text-to-image models like Stable Diffusion, our tools help you find the right model, prompt, configuration and consistently monitor their behaviors in production.\r\n\r\n---\r\n\r\n**PromptTools**: the first open-source, developer-focused SDK for experimenting with and evaluating prompts, models, and vector databases. You can try the repo here: https://github.com/hegelai/prompttools. If you're building with LLMs and struggling with evaluation, reach out and we can help.",
-      "website": "https://hegel-ai.com",
-      "yc_url": "https://www.ycombinator.com/companies/hegel-ai",
-      "yc_batch": "Summer 2023",
-      "team_size": 2,
-      "stage": "Early",
-      "status": "Active",
-      "industries": [
-        "B2B",
-        "Infrastructure"
-      ],
-      "tags": [],
-      "locations": [
-        "New York City, NY, USA"
-      ],
-      "is_hiring": false,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/d4c1505ac12ec772ffd315c1efa3139c51ae9e35.png",
       "sponsorship": null
     },
     {
@@ -13382,6 +13330,36 @@
       "sponsorship": null
     },
     {
+      "id": "yc-kilvin",
+      "name": "Kilvin",
+      "slug": "kilvin",
+      "one_liner": "Custom software for your business",
+      "long_description": "Kilvin is an AI-native agency that builds custom software solutions for non-technical teams.\r\n\r\nWith AI, the future of software is democratized. Every team deserves tools built exactly for them, not off-the-shelf SaaS products they need to adapt to. Kilvin makes it a reality, delivering a private, secure workspace of custom applications, built around your workflows and ready in days, not months.\r\n\r\nNo engineers needed on your side. Just software that fits exactly how you work.",
+      "website": "https://www.kilvin.ai",
+      "yc_url": "https://www.ycombinator.com/companies/kilvin",
+      "yc_batch": "Fall 2024",
+      "team_size": 3,
+      "stage": "Early",
+      "status": "Active",
+      "industries": [
+        "B2B",
+        "Engineering, Product and Design"
+      ],
+      "tags": [
+        "Developer Tools",
+        "Productivity",
+        "Data Engineering",
+        "Automation",
+        "AI"
+      ],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": false,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/b8aa78b8b96db85bb2ce800dc4eae6fc788564af.png",
+      "sponsorship": null
+    },
+    {
       "id": "yc-kimpton",
       "name": "Kimpton",
       "slug": "kimpton",
@@ -14358,34 +14336,6 @@
       ],
       "is_hiring": false,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/74fe59b0fad86e3ef763c2294a3eb1d69431df2b.png",
-      "sponsorship": null
-    },
-    {
-      "id": "yc-mednet",
-      "name": "Mednet",
-      "slug": "mednet",
-      "one_liner": "Mednet helps doctors answer their toughest clinical questions \u2014\u2026",
-      "long_description": "Mednet helps doctors answer their toughest clinical questions \u2014 blending AI, medical literature, and real-world physician expertise. Co-founded by siblings Samir Housri and Dr. Nadine Housri while navigating their father's cancer treatment, Mednet was created to capture the undocumented clinical knowledge that makes the difference in patient care. Today, over 40,000 US physicians use Mednet to navigate complex cases, make better-informed decisions, and shape industry innovation \u2014 ensuring that every patient benefits from the collective expertise of the medical community",
-      "website": "https://www.themednet.org",
-      "yc_url": "https://www.ycombinator.com/companies/mednet",
-      "yc_batch": "Winter 2017",
-      "team_size": 35,
-      "stage": "Growth",
-      "status": "Active",
-      "industries": [
-        "Healthcare",
-        "Healthcare IT"
-      ],
-      "tags": [
-        "Health Tech",
-        "Healthcare",
-        "Social Network"
-      ],
-      "locations": [
-        "New York City, NY, USA"
-      ],
-      "is_hiring": false,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/0f87063bea379185eb403bf77343185532b0b26a.png",
       "sponsorship": null
     },
     {
@@ -17444,6 +17394,30 @@
       "sponsorship": null
     },
     {
+      "id": "yc-robby",
+      "name": "Robby",
+      "slug": "robby",
+      "one_liner": "AI agents that grow revenue for home services businesses",
+      "long_description": "Robby is an AI growth engine for home services businesses that uncovers revenue opportunities and collects additional data from every technician visit. Our AI combines customer and third party data to generate dozens of new leads every day, and then arms the technicians with talking points to increase close rates, giving GMs a single command center to manage and drive revenue. We have several paying customers that are each uncovering 6 figures in additional revenue opportunities every week. On our first day of launch, we helped close $40k in new business within an hour.\r\n\r\nOur team has spent the last few months riding along with dozens of technicians and shadowing every position in the office to best understand the industry. We're also studying for the EPA 608 exam to become certified technicians ourselves.\r\n\r\nVineet and Feroze have both built critical products and infra at prominent startups (Ironclad, Porter, Affinity, Uber, Cloud Health Systems). Joe previously consulted PE firms on software acquisitions and led home services growth projects at Bain. We all met at Harvard Business School, and dropped out to work on Robby full-time.",
+      "website": "https://tryrobby.com",
+      "yc_url": "https://www.ycombinator.com/companies/robby",
+      "yc_batch": "Winter 2026",
+      "team_size": 3,
+      "stage": "Early",
+      "status": "Active",
+      "industries": [
+        "B2B",
+        "Productivity"
+      ],
+      "tags": [],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": false,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/19d0e4c250082b6d92fda2c96cf3af7a535c03a5.png",
+      "sponsorship": null
+    },
+    {
       "id": "yc-rocketrip",
       "name": "Rocketrip",
       "slug": "rocketrip",
@@ -17680,6 +17654,34 @@
       "sponsorship": null
     },
     {
+      "id": "yc-rutter",
+      "name": "Rutter",
+      "slug": "rutter",
+      "one_liner": "The Unified API for Business Financial Data",
+      "long_description": "Rutter is the unified API infrastructure powering the next generation of B2B fintech. We help tech-forward companies build seamlessly integrated financial products by connecting to their customers' systems of record, from accounting platforms to e-commerce systems.\r\n\r\nThe financial operations landscape is fragmented across hundreds of platforms (QuickBooks, NetSuite, Shopify, Stripe, etc.). Without Rutter, companies must spend thousands of engineering hours building and maintaining these critical integrations.\r\n\r\nOur Universal API provides the same level of granularity as direct integrations while using a single, consistent schema. This enables our customers to build end-to-end workflows for financial planning, lending, expense management, AP/AR automation, and more, in days, not months.\r\n\r\nLeading fintechs like Mercury, Airwallex, and Orb trust Rutter to power their integrated financial solutions.\r\n\r\nLearn more: https://www.rutter.com/",
+      "website": "https://rutter.com",
+      "yc_url": "https://www.ycombinator.com/companies/rutter",
+      "yc_batch": "Summer 2019",
+      "team_size": 24,
+      "stage": "Growth",
+      "status": "Acquired",
+      "industries": [
+        "B2B",
+        "Engineering, Product and Design"
+      ],
+      "tags": [
+        "Developer Tools",
+        "Fintech",
+        "B2B"
+      ],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": false,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/58546f561c6a3cd285083ee0d5e1c3c9c285fcb2.png",
+      "sponsorship": null
+    },
+    {
       "id": "yc-ryse",
       "name": "Ryse",
       "slug": "ryse",
@@ -17706,6 +17708,32 @@
       ],
       "is_hiring": false,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/b3127fdf5e5c4be37c6ea79ff2812b08ce513d40.png",
+      "sponsorship": null
+    },
+    {
+      "id": "yc-somatic",
+      "name": "SOMATIC",
+      "slug": "somatic",
+      "one_liner": "Bathroom cleaning robots for office buildings. ",
+      "long_description": "Video: https://www.youtube.com/watch?v=XCY2-eDQ-X0",
+      "website": "http://getsomatic.com",
+      "yc_url": "https://www.ycombinator.com/companies/somatic",
+      "yc_batch": "Winter 2020",
+      "team_size": 31,
+      "stage": "Early",
+      "status": "Active",
+      "industries": [
+        "Industrials",
+        "Manufacturing and Robotics"
+      ],
+      "tags": [
+        "Robotics"
+      ],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": false,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/f23007b7bbf72d015d806b6e02a0a3432a5c5266.png",
       "sponsorship": null
     },
     {
@@ -18314,6 +18342,30 @@
       "sponsorship": null
     },
     {
+      "id": "yc-spherecast",
+      "name": "Spherecast",
+      "slug": "spherecast",
+      "one_liner": "AI Supply Chain Manager for CPG",
+      "long_description": "Spherecast is building Agnes, the AI Supply Chain Manager for Consumer Goods. \r\n\r\nAgnes decides what to produce, where to make it, and how to move it through factories, warehouses, and channels \u2013\u00a0simulating thousands of options in seconds and executing the best plan.\r\n\r\nWe are building Agnes to shape the physical flow of goods in the world, turning it into something as programmable as code.\r\n\r\nWhen we succeed, every consumer product you touch will run on the Spherecast stack \u2013 planned in the Spherecast OS, executed over Spherecast Rails, and optimized by the shared Spherecast Network.\r\n\r\nOracle turned atoms into bits.\r\nSpherecast turns bits back to atoms, but globally optimized.\r\n\r\nBe part of the next $T company.",
+      "website": "https://www.spherecast.ai/",
+      "yc_url": "https://www.ycombinator.com/companies/spherecast",
+      "yc_batch": "Summer 2024",
+      "team_size": 10,
+      "stage": "Early",
+      "status": "Active",
+      "industries": [
+        "B2B",
+        "Supply Chain and Logistics"
+      ],
+      "tags": [],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": false,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/2a43915880e9457258d58ab7ad09815c195bf21a.png",
+      "sponsorship": null
+    },
+    {
       "id": "yc-spoken",
       "name": "Spoken",
       "slug": "spoken",
@@ -18915,34 +18967,6 @@
       ],
       "is_hiring": false,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/441b34e3b91d1925fe09d25d993360b31f740df4.png",
-      "sponsorship": null
-    },
-    {
-      "id": "yc-useterse",
-      "name": "Terse",
-      "slug": "useterse",
-      "one_liner": "Open Source Infrastructure for Multiplayer AI",
-      "long_description": "We build infrastructure to power agentic systems such as software factories, multiplayer agent frameworks and agent coordination.",
-      "website": "https://www.useterse.ai/",
-      "yc_url": "https://www.ycombinator.com/companies/useterse",
-      "yc_batch": "Fall 2026",
-      "team_size": 2,
-      "stage": "Early",
-      "status": "Active",
-      "industries": [
-        "B2B",
-        "Infrastructure"
-      ],
-      "tags": [
-        "API",
-        "Infrastructure",
-        "AI"
-      ],
-      "locations": [
-        "New York City, NY, USA"
-      ],
-      "is_hiring": false,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/cd6be2cf6a34817d94716dd43cba7de917787b78.png",
       "sponsorship": null
     },
     {
