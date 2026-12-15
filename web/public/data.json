@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T20:24:32+00:00",
-  "company_count": 766,
+  "generated_at": "2026-12-15T03:01:41+00:00",
+  "company_count": 767,
   "companies": [
     {
       "id": "yc-222",
@@ -438,7 +438,7 @@
         "New York City, NY, USA"
       ],
       "is_hiring": true,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/815d0ff1058841ad5ec2314755cc2f91d92a6472.png",
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/d0d4faa7b1c690e60e92d7e44861ed40561befcf.png",
       "sponsorship": null
     },
     {
@@ -622,6 +622,35 @@
       ],
       "is_hiring": true,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/41e4a3c8483aa9a861c7be4030f6eabf0407ad5e.png",
+      "sponsorship": null
+    },
+    {
+      "id": "yc-avout",
+      "name": "Avout",
+      "slug": "avout",
+      "one_liner": "Financing the physical buildout of the American frontier",
+      "long_description": "Avout finances equipment for physical AI companies, starting with robot fleets, data centers, and data receivables.\r\n\r\nHardware startups pay for machines with venture equity, the most expensive money they'll raise. We package each deal so lenders can price it, match it to the right fund, and run it to close. Every deal adds to the record of how these machines perform, default and recover, which no lender has today.\r\n\r\nWe have 3 live deals for $7, $10M in LOIs from capital providers, and our first $1.5M term sheet for a data center company. \r\n\r\nArtem founded FarmTogether (YC W'18 accepted) and made farmland investable: $220M across 50 deals and 2,000 investors. FarmTogether is acting as our first capital partner where it has access to 40,000 potential investors (HNWI, FO, RIAs). Before that he invested at Ontario Teachers' Pension Plan. Cody built banking and payments systems at Interac, Moneris and TD Bank.",
+      "website": "https://www.avoutcapital.com",
+      "yc_url": "https://www.ycombinator.com/companies/avout",
+      "yc_batch": "Fall 2026",
+      "team_size": 2,
+      "stage": "Early",
+      "status": "Active",
+      "industries": [
+        "Fintech"
+      ],
+      "tags": [
+        "Fintech",
+        "Hard Tech",
+        "Hardware",
+        "Data Science",
+        "Lending"
+      ],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": true,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/05baf08f913ac1b26e529d99ba1ec594c8e02576.png",
       "sponsorship": null
     },
     {
@@ -845,6 +874,35 @@
       "sponsorship": null
     },
     {
+      "id": "yc-bravi",
+      "name": "Bravi",
+      "slug": "bravi",
+      "one_liner": "AI operating system for home improvement manufacturers",
+      "long_description": "Bravi helps manufacturers of windows, doors, and other home improvement products turn fragmented technical and commercial data into tools their teams can use instantly. \r\n\r\nOur AI platform helps sales, customer service, and field teams answer technical questions, configure complex products, generate quotes, and retrieve order information by connecting to existing documentation, catalogs, ERP, CRM, and pricing systems.\r\n\r\nBravi is already live with leading installers and manufacturers across Europe and the US, turning missed demand into revenue.",
+      "website": "https://www.bravi.app/",
+      "yc_url": "https://www.ycombinator.com/companies/bravi",
+      "yc_batch": "Fall 2025",
+      "team_size": 8,
+      "stage": "Early",
+      "status": "Active",
+      "industries": [
+        "B2B"
+      ],
+      "tags": [
+        "B2B",
+        "Manufacturing",
+        "Automation",
+        "Home Services",
+        "AI Assistant"
+      ],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": true,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/293f67239064e77044472c7d1555aed47f6899c7.png",
+      "sponsorship": null
+    },
+    {
       "id": "yc-buoyant-aero",
       "name": "Buoyant Aero",
       "slug": "buoyant-aero",
@@ -1006,36 +1064,6 @@
       "sponsorship": null
     },
     {
-      "id": "yc-cedana",
-      "name": "Cedana",
-      "slug": "cedana",
-      "one_liner": "Fast, reliable, reproducible AI with GPU live migration",
-      "long_description": "Cedana (YC S23) brings hyperscaler and frontier-lab orchestration capabilities for AI workflows. Our core capability is live migration for CPUs and GPUs workloads. This increases cost savings up to 80%, accelerates time to first token 2-10x, and enables stateful reliability of training jobs even through catastrophic GPU failures. We've integrated our solution into K8s, and support Kueue and Slurm for training distributed jobs, and Kserve for serving inference.  \u00a0 \r\n\r\nOpenAI, Meta and Microsoft have flavors of these capabilities internally and we\u2019re bringing them to everyone.\u00a0\r\n\r\nOur vision is to transform cloud compute into a real-time, arbitraged commodity.\u00a0\r\n\r\nhttps://www.cedana.ai",
-      "website": "https://cedana.ai",
-      "yc_url": "https://www.ycombinator.com/companies/cedana",
-      "yc_batch": "Summer 2023",
-      "team_size": 5,
-      "stage": "Early",
-      "status": "Active",
-      "industries": [
-        "B2B",
-        "Infrastructure"
-      ],
-      "tags": [
-        "Deep Learning",
-        "Developer Tools",
-        "Cloud Computing",
-        "Infrastructure",
-        "AI"
-      ],
-      "locations": [
-        "New York City, NY, USA; Remote"
-      ],
-      "is_hiring": true,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/765d8a1a78a1c5939f354a26be87d3c1c1696290.png",
-      "sponsorship": null
-    },
-    {
       "id": "yc-celltype",
       "name": "CellType",
       "slug": "celltype",
@@ -1057,33 +1085,6 @@
       ],
       "is_hiring": true,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/7626449e8e50e3bcef406586024dca5da4b7918b.png",
-      "sponsorship": null
-    },
-    {
-      "id": "yc-channel3",
-      "name": "Channel3",
-      "slug": "channel3",
-      "one_liner": "Database of every product on the internet",
-      "long_description": "Channel3 is building a database of every product on the internet.\r\n\r\nGoogle and OpenAI maintain vast product graphs, but keep that valuable data to themselves. Channel3 gives every developer access, opening a world of possibility for new shopping experiences across any vertical. For instance, developers could build AI fashion stylists or give their agents shopping capabilities.\r\n\r\nWe don\u2019t just collect product data; we actually understand it. With the latest image classification and reasoning models, we can match products across merchants\u2014even when listings and images differ\u2014recognize variants, and surface the perfect matches for every search. As we grow, we\u2019ll capture unique insights into what users want, click, and buy.\r\n\r\nAs AI models get smarter and cheaper, our flywheel accelerates: our catalog will improve, and it will be even easier for developers and vibe-coders to build on our infrastructure. To further incentivize building on Channel3, we provide built-in monetization; developers earn commissions on sales they drive.\r\n\r\nAlex discovered this need while building an AI tutor that could recommend products and earn affiliate revenue. When no solution existed, he persuaded his smartest friend from Duke and former co-founder George to leave Palantir and build Channel3 together.",
-      "website": "https://trychannel3.com",
-      "yc_url": "https://www.ycombinator.com/companies/channel3",
-      "yc_batch": "Summer 2025",
-      "team_size": 5,
-      "stage": "Early",
-      "status": "Active",
-      "industries": [
-        "B2B",
-        "Retail"
-      ],
-      "tags": [
-        "E-commerce",
-        "AI"
-      ],
-      "locations": [
-        "New York City, NY, USA"
-      ],
-      "is_hiring": true,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/68ab8f3604e8e37628ae61b0f2bc76124389ada3.png",
       "sponsorship": null
     },
     {
@@ -1571,7 +1572,7 @@
       "website": "https://www.coveragecat.com/",
       "yc_url": "https://www.ycombinator.com/companies/coverage-cat",
       "yc_batch": "Summer 2022",
-      "team_size": 4,
+      "team_size": 5,
       "stage": "Early",
       "status": "Active",
       "industries": [
@@ -2150,6 +2151,34 @@
       "sponsorship": null
     },
     {
+      "id": "yc-financial-datasets",
+      "name": "Financial Datasets",
+      "slug": "financial-datasets",
+      "one_liner": "Connect your agent to the stock market ",
+      "long_description": "Financial Datasets is an applied AI research lab building search and data infrastructure for agents, starting with financial markets.\r\n\r\nWe turn filings, company disclosures, and market data into structured, searchable information - helping agents find relevant facts, answer financial questions, and monitor markets in real time.\r\n\r\nFor 40 years, market data was built for people reading screens. We're rebuilding it for agents that research every company, all day, across the world.",
+      "website": "https://financialdatasets.ai/",
+      "yc_url": "https://www.ycombinator.com/companies/financial-datasets",
+      "yc_batch": "Summer 2026",
+      "team_size": null,
+      "stage": "Early",
+      "status": "Active",
+      "industries": [
+        "B2B"
+      ],
+      "tags": [
+        "Fintech",
+        "Investing",
+        "AI",
+        "Stocks"
+      ],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": true,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/4b4bdae68fdd8f9d994fab11fca6b30709eb7e7c.png",
+      "sponsorship": null
+    },
+    {
       "id": "yc-finosu",
       "name": "Finosu",
       "slug": "finosu",
@@ -2431,32 +2460,6 @@
       ],
       "is_hiring": true,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/c7fdddf8ec5888d8687aed85602772057188b1cd.png",
-      "sponsorship": null
-    },
-    {
-      "id": "yc-gather-2",
-      "name": "Gather",
-      "slug": "gather-2",
-      "one_liner": "Building a better way to meet online.",
-      "long_description": "Gather is a video chat platform designed to make virtual interactions more human. Our mission is to create opportunity and connection for everyone, no matter where they are. We do this by building the Metaverse, a virtual layer over the physical world where people can work, socialize, and learn. \r\n\r\nSince we launched in May of 2020, Gather has brought millions of people together. We have raised a total of $77 million in Series A and B from Sequoia Capital, Index Ventures, and more. We\u2019re a small, friendly team based out of a state-of-the-art virtual office, where you can work whenever and wherever suits you. Come join us!\r\n\r\nhttps://www.fastcompany.com/90692692/gather-inclusive-metaverse-vr",
-      "website": "https://www.gather.town/",
-      "yc_url": "https://www.ycombinator.com/companies/gather-2",
-      "yc_batch": "Summer 2019",
-      "team_size": 60,
-      "stage": "Early",
-      "status": "Active",
-      "industries": [
-        "Consumer",
-        "Social"
-      ],
-      "tags": [
-        "Metaverse"
-      ],
-      "locations": [
-        "New York City, NY, USA; San Francisco, CA, USA; Remote"
-      ],
-      "is_hiring": true,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/7861de884111e3c22dce9bd8a25a30fafb7149ec.png",
       "sponsorship": null
     },
     {
@@ -2766,33 +2769,6 @@
       "sponsorship": null
     },
     {
-      "id": "yc-hazel-2",
-      "name": "Hazel",
-      "slug": "hazel-2",
-      "one_liner": "AI-enabled procurement for government",
-      "long_description": "Hazel builds AI-powered procurement software for U.S. state, local, and federal government agencies. We automate the full procurement process including requirements generation, market research, solicitation drafting, and proposal evaluation. Agencies use Hazel to save time and money while improving compliance.",
-      "website": "https://hazelai.com",
-      "yc_url": "https://www.ycombinator.com/companies/hazel-2",
-      "yc_batch": "Winter 2024",
-      "team_size": 7,
-      "stage": "Early",
-      "status": "Active",
-      "industries": [
-        "Government"
-      ],
-      "tags": [
-        "GovTech",
-        "Procurement",
-        "AI"
-      ],
-      "locations": [
-        "New York City, NY, USA"
-      ],
-      "is_hiring": true,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/27eb77e66d041fd97b3afe3275e43bfa07c30bf6.png",
-      "sponsorship": null
-    },
-    {
       "id": "yc-heron",
       "name": "Heron",
       "slug": "heron",
@@ -2875,30 +2851,6 @@
       ],
       "is_hiring": true,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/52f8bfabfa73534a4e180ab67b04914310f2a95e.png",
-      "sponsorship": null
-    },
-    {
-      "id": "yc-inlet-2",
-      "name": "Inlet",
-      "slug": "inlet-2",
-      "one_liner": "AI timekeeping for legal professionals.",
-      "long_description": "Attorneys at small- and medium-sized law firms juggle dozens of matters, context-switching throughout the day \u2013 and often failing to record their billable time for every task they worked on.\r\n\r\nInlet records these tasks automatically \u2013\u00a0eliminating painful admin time and increasing their revenue.",
-      "website": "https://inletai.com",
-      "yc_url": "https://www.ycombinator.com/companies/inlet-2",
-      "yc_batch": "Summer 2023",
-      "team_size": 2,
-      "stage": "Early",
-      "status": "Active",
-      "industries": [
-        "B2B",
-        "Legal"
-      ],
-      "tags": [],
-      "locations": [
-        "New York City, NY, USA"
-      ],
-      "is_hiring": true,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/947ea79d41ed24389e0a80ad75da05f02c0c5dd7.png",
       "sponsorship": null
     },
     {
@@ -3803,12 +3755,12 @@
       "id": "yc-nourish",
       "name": "Nourish",
       "slug": "nourish",
-      "one_liner": "Telehealth dietitians covered by insurance",
-      "long_description": "Nourish is solving America's healthcare crisis by helping people eat better. We connect chronic condition patients with a Registered Dietitian via telehealth and get it covered by their health insurance.",
+      "one_liner": "Virtual lifestyle medicine practice",
+      "long_description": "Nourish is solving America's healthcare crisis by making healthy living easy. We combine a personalized care team and technology to treat chronic disease.",
       "website": "https://nourish.com",
       "yc_url": "https://www.ycombinator.com/companies/nourish",
       "yc_batch": "Winter 2021",
-      "team_size": 250,
+      "team_size": 400,
       "stage": "Growth",
       "status": "Active",
       "industries": [
@@ -3936,13 +3888,13 @@
       "sponsorship": null
     },
     {
-      "id": "yc-olympian-motors",
-      "name": "Olympian Motors",
-      "slug": "olympian-motors",
-      "one_liner": "Next-generation, modular electric vehicles",
-      "long_description": "\u26a1\ufe0fOlympian manufactures timeless, art-deco electric vehicles. We challenge today\u2019s mundane, over-standardized car designs produced by the traditional automotive industry.\r\n\r\n\u25ba Olympian EVs are powered by an open, modular EV architecture. We are pioneering a new modular production model in the U.S., delivering 85\u201390% reductions in tooling and machinery costs, and achieved 60\u201380% faster production-lead-times compared to legacy automakers in the U.S.\r\n\r\n\ud83d\udcb8 Revenue Backlog: $61M+\r\n\ud83d\ude97 Number of Orders: 790+\r\n\ud83c\udfed Production Capacity: 2,400 units in 2026\r\n\u2705 Backed by: YC, NVIDIA, Climate Capital, Mobility Vision, Amazon AWS, Soma & Collaborative.\r\n\r\n--\r\nOlympian has two pillars:\r\n1) Art-deco, aesthetic, but simple electric cars\r\n2) Modular EV architecture that enables rapid, cost-efficient production.\r\n\r\nOlympian rejects today's mundane and over-standardized car experience.   We challenge the 40-year status-quo in automotive design, and bring aesthetic, simplicity and color back to the cars. \r\n\r\nWe are manufacturing electric vehicles with our innovative 'modular' vehicle & drivetrain architecture (MVDS), providing Olympian with strong cost and lead-time advantages compared to legacy automakers like Tesla and Ford. Olympian is disrupting 120+ years old automotive industry and targeting to capture 7% market share in the U.S. automotive market by 2030.\r\n\r\nOlympian developed a fully-decoupled, modular, EV drivetrain system (eMVDS) that provides a 'Lego-like' vehicle architecture. Built on 4-core-hardware and 2-core software modules, Olympus eMVDS platform unlocks 80% reduction in tooling & machinery costs and built ~60% faster production lead time. ",
-      "website": "https://olympianmotors.com/",
-      "yc_url": "https://www.ycombinator.com/companies/olympian-motors",
+      "id": "yc-olympus-auto",
+      "name": "Olympus Auto",
+      "slug": "olympus-auto",
+      "one_liner": "Building timeless electric cars and open-source EV platforms.",
+      "long_description": "\u26a1\ufe0fOlympus manufactures timeless electric vehicles and open-source EV platform chassis. We challenge today\u2019s mundane, over-standardized car designs produced by the traditional automotive industry.\r\n\r\n\u25ba Olympus EVs are powered by an open, modular EV architecture. We are pioneering a new modular production model in the U.S., delivering 85\u201390% reductions in tooling and machinery costs, and achieved 60\u201380% faster production-lead-times compared to legacy automakers in the U.S.\r\n\r\n\ud83d\udcb8 Revenue Backlog: $69M+\r\n\ud83d\ude97 Number of Orders: 840+\r\n\ud83c\udfed Production Capacity: 600 units in 2027\r\n\r\n--\r\nOlympus has two pillars:\r\n1) Art-deco, aesthetic, but simple electric cars\r\n2) Modular EV architecture that enables rapid, cost-efficient production.\r\n\r\nOlympus rejects today's mundane and over-standardized car experience.  We challenge the 40-year status-quo in automotive design, and bring aesthetic, simplicity and color back to the cars. \r\n\r\nWe developed an open-source, fully-decoupled, EV drivetrain system (eMVDS) that provides a 'Lego-like' vehicle architecture. Built on 4-core-hardware and 2-core software modules, Olympus eMVDS platform unlocks 80% reduction in tooling & machinery costs and built ~60% faster production lead time. ",
+      "website": "https://olympus.auto",
+      "yc_url": "https://www.ycombinator.com/companies/olympus-auto",
       "yc_batch": "Winter 2022",
       "team_size": 10,
       "stage": "Early",
@@ -3962,7 +3914,7 @@
         "New York City, NY, USA"
       ],
       "is_hiring": true,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/295a828c811272d963b3ebd52d4f226bb1023827.png",
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/dca44b25936a83e96e6a0e66f91e9bd769ecfd37.png",
       "sponsorship": null
     },
     {
@@ -4592,7 +4544,7 @@
       "website": "https://qfex.com",
       "yc_url": "https://www.ycombinator.com/companies/qfex",
       "yc_batch": "Spring 2025",
-      "team_size": 14,
+      "team_size": 21,
       "stage": "Early",
       "status": "Active",
       "industries": [
@@ -4941,13 +4893,13 @@
       "id": "yc-rollstack-2",
       "name": "Rollstack",
       "slug": "rollstack-2",
-      "one_liner": "Automate data-driven slide decks and documents with AI",
-      "long_description": "At Rollstack, we are revolutionizing the way businesses share and communicate data and insights. Organizations worldwide rely on slide decks and documents to make informed decisions, whether for leadership, clients, or partners. Yet, preparing these materials often consumes countless hours. Rollstack fully automates that.\r\n\r\nWe help some of the world's leading organizations\u2014from mid-sized to public companies like SoFi, Zillow and Whirlpool\u2014in automating their slide decks and documents. Headquartered in New York, we offer a remote-friendly workplace and are backed by Insight Partners and Y Combinator, the most successful startup incubator in the world that produced the likes of Airbnb, Twitch, Instacart, Dropbox, Reddit, Doordash, Stripe, Coinbase, etc.\r\n\r\nOur team operates with speed and focus to deliver outsized impacts for our customers. We approach every challenge with first principles, never assuming things have to be done a certain way. We are a diverse team that believes intelligence and kindness go hand in hand, welcoming individuals from all backgrounds. Our persistence and rapid execution define us as a category leader and a future generational company.",
+      "one_liner": "The AI presentation platform for business reporting",
+      "long_description": "At Rollstack, we are building the AI presentation platform for business reporting. Organizations worldwide rely on slide decks to make their most important decisions, whether for leadership, clients, or partners. Yet building those decks still consumes countless hours of pulling numbers and formatting slides. Rollstack turns a company's trusted data into finished presentations, in its own template and with every number traced to its source, and keeps them up to date automatically.\r\n\r\nWe help some of the world's leading organizations, from mid-sized to public companies like SoFi, Zillow, and Whirlpool, in automating their slide decks and documents. Headquartered in New York, we offer a remote-friendly workplace and are backed by Insight Partners and Y Combinator.\r\n\r\nOur team operates with speed and focus to deliver outsized impacts for our customers. We approach every challenge with first principles, never assuming things have to be done a certain way. We are a diverse team that believes intelligence and kindness go hand in hand, welcoming individuals from all backgrounds. Our persistence and rapid execution define us as a category leader and a future generational company.",
       "website": "https://www.rollstack.com",
       "yc_url": "https://www.ycombinator.com/companies/rollstack-2",
       "yc_batch": "Winter 2023",
-      "team_size": 30,
-      "stage": "Growth",
+      "team_size": 25,
+      "stage": "Early",
       "status": "Active",
       "industries": [
         "B2B",
@@ -4998,12 +4950,12 @@
       "id": "yc-rovi-health",
       "name": "Rovi Health",
       "slug": "rovi-health",
-      "one_liner": "AI healthcare concierge for employees",
-      "long_description": "We deliver high-quality, cost-effective healthcare to employees through text. Employers cut 10\u201320% of healthcare spend. Employees get concierge care that improves outcomes.\r\n\r\nOur AI agents analyze clinical data to identify care needs. We treat common conditions through our integrated virtual clinic. For more complex care, our agents find the best in-network providers using millions of price and quality data points, and handle end-to-end appointment booking. ",
+      "one_liner": "Clinical intelligence for employer health plans",
+      "long_description": "Rovi is the clinical intelligence layer for employer health plans.\n\nTwo in-network doctors can differ widely in cost and quality, yet members pay the same copay. Rovi fixes that on the plan an employer already has. We score every provider on price and quality, and the plan pays members back for choosing the best.\n\nOur nurses and AI agents catch care needs early from claims and hospital alerts, reach members before they book, schedule the visit and follow up. Our virtual clinic treats common conditions directly.\n\nBecause members follow our recommendations, we contract directly with the best providers, including centers of excellence for surgery, where employers see 40\u201350% lower costs and members get high-quality care for $0.\n\nWe have over 150,000 contracted lives and are integrated with 32+ TPAs and carriers.",
       "website": "https://www.rovi.health",
       "yc_url": "https://www.ycombinator.com/companies/rovi-health",
       "yc_batch": "Fall 2025",
-      "team_size": 3,
+      "team_size": 10,
       "stage": "Early",
       "status": "Active",
       "industries": [
@@ -5020,7 +4972,7 @@
         "New York City, NY, USA"
       ],
       "is_hiring": true,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/854d5ebc9419a8974e7acf5bf13e395923c740a6.png",
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/a4aaf08376fbaceb069d9260ccfba1cf7812c154.png",
       "sponsorship": null
     },
     {
@@ -5460,7 +5412,7 @@
       "website": "https://www.stardex.com",
       "yc_url": "https://www.ycombinator.com/companies/stardex",
       "yc_batch": "Summer 2021",
-      "team_size": 9,
+      "team_size": 10,
       "stage": "Early",
       "status": "Active",
       "industries": [
@@ -5481,16 +5433,17 @@
       "id": "yc-stepful",
       "name": "Stepful",
       "slug": "stepful",
-      "one_liner": "Online Training for Healthcare Jobs",
-      "long_description": "Stepful trains people with a high school education in 4 months and places them into healthcare jobs. Healthcare is the fastest growing industry in the US accounting for 40% of all jobs added including medical assistants, nursing assistants, and phlebotomists.",
+      "one_liner": "Healthcare Workforce Training System",
+      "long_description": "Stepful is the employer-embedded healthcare workforce training system that helps health systems train practice-ready, clinical talent inside their own system, without having to build the infrastructure themselves.\r\n",
       "website": "https://www.stepful.com",
       "yc_url": "https://www.ycombinator.com/companies/stepful",
       "yc_batch": "Summer 2021",
-      "team_size": 100,
+      "team_size": 120,
       "stage": "Growth",
       "status": "Active",
       "industries": [
-        "Education"
+        "B2B",
+        "Recruiting and Talent"
       ],
       "tags": [
         "eLearning",
@@ -5500,7 +5453,7 @@
         "New York City, NY, USA"
       ],
       "is_hiring": true,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/c0728d93169a360b05d77534d03fed918d3868a4.png",
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/15d482c56ac81c0171581ac4a223c41dc89163d8.png",
       "sponsorship": null
     },
     {
@@ -5615,30 +5568,6 @@
       "sponsorship": null
     },
     {
-      "id": "yc-sweetspot",
-      "name": "Sweetspot",
-      "slug": "sweetspot",
-      "one_liner": "AI for Government Contracting.",
-      "long_description": "Sweetspot is an all-in-one government sales platform, powered by AI. We help businesses find, manage, and respond to government opportunities.\r\n",
-      "website": "https://www.sweetspot.so/",
-      "yc_url": "https://www.ycombinator.com/companies/sweetspot",
-      "yc_batch": "Summer 2023",
-      "team_size": 10,
-      "stage": "Early",
-      "status": "Active",
-      "industries": [
-        "B2B",
-        "Engineering, Product and Design"
-      ],
-      "tags": [],
-      "locations": [
-        "New York City, NY, USA"
-      ],
-      "is_hiring": true,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/fe6baa1904091bdaa3920767037ba84111cedebf.png",
-      "sponsorship": null
-    },
-    {
       "id": "yc-swiftsku",
       "name": "SwiftSku",
       "slug": "swiftsku",
@@ -5693,15 +5622,43 @@
       "sponsorship": null
     },
     {
+      "id": "yc-taktile",
+      "name": "Taktile",
+      "slug": "taktile",
+      "one_liner": "Taktile is the Agentic Decision Platform for banking and insurance.",
+      "long_description": "Taktile is the Agentic Decision Platform for banking and insurance. Our platform combines data, rules, AI agents, and human expertise to enable banks and insurers to constantly improve business and consumer underwriting, customer onboarding, and claims management. Over 200 banks and insurers use Taktile to onboard more qualified customers, lend to the right businesses, and settle claims faster. Our team of forward-deployed engineers enables risk, operations, and technical teams to implement, test, and refine every decision while staying in control.\r\n\r\nTaktile is backed by leading investors including Goldman Sachs, Index Ventures, Tiger Global, Balderton Capital, and Y Combinator.",
+      "website": "http://www.taktile.com",
+      "yc_url": "https://www.ycombinator.com/companies/taktile",
+      "yc_batch": "Summer 2020",
+      "team_size": 150,
+      "stage": "Early",
+      "status": "Active",
+      "industries": [
+        "B2B"
+      ],
+      "tags": [
+        "Fintech",
+        "Machine Learning",
+        "Enterprise Software",
+        "AI"
+      ],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": true,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/2c2880060b072837a1d79c9a9951e4313c207f2a.png",
+      "sponsorship": null
+    },
+    {
       "id": "yc-tennr",
       "name": "Tennr",
       "slug": "tennr",
-      "one_liner": "Fast, Transparent Patient Experiences",
-      "long_description": "Tennr is solving the black hole problem in healthcare by leveraging models to digitize the flow of paperwork between healthcare providers.\r\n--\r\nToday, when you go to your doctor and need to be referred to a specialist (e.g., for sleep apnea), your doctor sends a fax (yes, in 2024, 90% of provider-provider communication is a 1980s fax). These are often converted into 20+ page PDFs, with handwritten (doctor\u2019s handwriting!) notes, in thousands of different formats. The problem is so complex that a person has to read it, type it up, and manually enter your information. Tennr built RaeLM\u2122 (7B\u2014trained on 3M+ documents) to read these docs, talk to your doc to ensure nothing is missed, and text you to help schedule your appointment so you can get better, faster.\r\n",
+      "one_liner": "Frictionless patient flow",
+      "long_description": "Tennr is AI for healthcare administrative teams. By handling the work between every step of the patient journey (faxes, phone calls, payer and patient comms, policy reviews, and prior authorizations), Tennr helps providers convert more patients to care, cut administrative care delays, and face fewer denials. It\u2019s healthcare made frictionless.\r\n",
       "website": "https://www.tennr.com",
       "yc_url": "https://www.ycombinator.com/companies/tennr",
       "yc_batch": "Winter 2023",
-      "team_size": 205,
+      "team_size": 302,
       "stage": "Growth",
       "status": "Active",
       "industries": [
@@ -6171,32 +6128,6 @@
       ],
       "is_hiring": true,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/c7be06dcb8a54a9986497faea1a7a0198198f052.png",
-      "sponsorship": null
-    },
-    {
-      "id": "yc-verdant",
-      "name": "Verdant",
-      "slug": "verdant",
-      "one_liner": "AI Agents to Make Local Gov Efficient",
-      "long_description": "Verdant sells AI agents to local government to make them more efficient. We're starting with permitting, the highest-volume workflow in local government that requires judgment. \r\n\r\nMany startups fail to sell to government, but not us - we've processed 200+ applications and gone from 0 to 4 paid deployments across 4 states with an average close time of 4 weeks.",
-      "website": "https://www.verdantapp.com/",
-      "yc_url": "https://www.ycombinator.com/companies/verdant",
-      "yc_batch": "Summer 2026",
-      "team_size": 2,
-      "stage": "Early",
-      "status": "Active",
-      "industries": [
-        "Government"
-      ],
-      "tags": [
-        "GovTech",
-        "AI"
-      ],
-      "locations": [
-        "New York City, NY, USA"
-      ],
-      "is_hiring": true,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/4de79d62c0767417bcc285f4339875d51c92131b.png",
       "sponsorship": null
     },
     {
@@ -6679,7 +6610,7 @@
       "yc_batch": "Summer 2022",
       "team_size": 2,
       "stage": "Early",
-      "status": "Active",
+      "status": "Acquired",
       "industries": [
         "Real Estate and Construction",
         "Housing and Real Estate"
@@ -6974,8 +6905,8 @@
       "id": "yc-alrighty",
       "name": "Alrighty",
       "slug": "alrighty",
-      "one_liner": "Email that only shows you what matters.",
-      "long_description": "Alrighty is a Mac mail app that fixes email. Anyone with your address can reach you, so most inboxes fill up with cold outreach, sales pitches, newsletters nobody reads and privacy-policy updates, and the few emails that matter get buried. Alrighty gets that mail out of your way and lets the AI you already use keep track of the conversations that matter. It works with the Gmail, iCloud and Outlook accounts you already have, and every AI feature is one you choose to turn on.",
+      "one_liner": "The smart inbox that only shows you what matters.",
+      "long_description": "Alrighty is the smart inbox that only shows you what matters, on Mac, Windows and Linux. Anyone with your address can reach you, so most inboxes fill up with cold outreach, sales pitches, newsletters nobody reads and privacy-policy updates, and the few emails that matter get buried. Alrighty gets that mail out of your way and lets the AI you already use keep track of the conversations that matter. It works with the Gmail, iCloud and Outlook accounts you already have, and every AI feature is one you choose to turn on.",
       "website": "https://alrighty.me",
       "yc_url": "https://www.ycombinator.com/companies/alrighty",
       "yc_batch": "Summer 2021",
@@ -7403,7 +7334,7 @@
       "name": "Arlo Industries",
       "slug": "arlo-industries",
       "one_liner": "Track drones and missiles without radars - Accurate, Passive, Scalable",
-      "long_description": "Arlo Industries is building a network of sensors that precisely tracks stealthy drones and aerial threats better than radars.\r\n\r\nThis capability does not exist yet because traditional radars are built on past war doctrines designed to protect single, centralised assets. Modern warfare, however, demands wide-area, persistent coverage that is both passive and economically scalable. By utilising a mesh architecture, Arlo Industries unlocks unprecedented asymmetric economics. The network is fundamentally built to scale: the cost of adding sensors grows linearly, but the tracking accuracy increases exponentially, delivering highly resilient, persistent coverage for a fraction of the cost of legacy systems.\r\n\r\nDeo founded Arlo Industries after spending over 6 years in the Israeli defence ecosystem, where he lived through multiple conflicts and experienced the Iron Dome and other systems in action against ICBMs and the infamous Shahed drones. Learning exactly how these defence systems could be improved after a Shahed exploded close to his apartment, he built Arlo Industries around the core philosophy that conflict should be concise & precise.\r\n\r\nThe people behind Arlo1 includes a PhD in drones and autonomy and military experts.\r\n\r\nArlo Industries has actively showcased this technology directly to Ukrainian militaries on the frontlines, as well as to operators across Europe and the USA.",
+      "long_description": "Arlo Industries is building a network of sensors that precisely tracks stealthy drones and aerial threats better than radars.\r\n\r\nThis capability does not exist yet because traditional radars are built on past war doctrines designed to protect single, centralised assets. Modern warfare, however, demands wide-area, persistent coverage that is both passive and economically scalable. By utilising a mesh architecture, Arlo Industries unlocks unprecedented asymmetric economics. The network is fundamentally built to scale: the cost of adding sensors grows linearly, but the tracking accuracy increases exponentially, delivering highly resilient, persistent coverage for a fraction of the cost of legacy systems.\r\n\r\nDeo founded Arlo Industries after spending over 6 years under multiple conflicts and experienced the Iron Dome and other systems in action against ICBMs and the infamous Shahed drones. Learning exactly how these defence systems could be improved after a Shahed exploded close to his apartment, he built Arlo Industries around the core philosophy that conflict should be concise & precise.\r\n\r\nArlo Industries has actively showcased this technology directly to Ukrainian militaries on the frontlines, as well as to operators across Europe and the USA.",
       "website": "https://arlo1.com/",
       "yc_url": "https://www.ycombinator.com/companies/arlo-industries",
       "yc_batch": "Spring 2026",
@@ -7480,8 +7411,8 @@
       "id": "yc-asterline",
       "name": "Asterline",
       "slug": "asterline",
-      "one_liner": "Quantitative trading of prediction markets",
-      "long_description": "Asterline is building automated systems to trade and provide liquidity on new markets.",
+      "one_liner": "Autonomous AI research for prediction markets",
+      "long_description": "Asterline develops AI systems for autonomous quantitative research. We equip agents with extensive data, computational resources, and specialized infrastructure to discover and exploit market inefficiencies.",
       "website": "https://asterlinetrading.com",
       "yc_url": "https://www.ycombinator.com/companies/asterline",
       "yc_batch": "Winter 2027",
@@ -7494,8 +7425,8 @@
       ],
       "tags": [
         "Fintech",
-        "Finance",
-        "Trading"
+        "Trading",
+        "AI"
       ],
       "locations": [
         "New York City, NY, USA"
@@ -7612,13 +7543,13 @@
       "sponsorship": null
     },
     {
-      "id": "yc-avelis-health",
-      "name": "Avelis Health",
-      "slug": "avelis-health",
+      "id": "yc-avelian-health",
+      "name": "Avelian Health",
+      "slug": "avelian-health",
       "one_liner": "We audit medical claims for self-insured employers and health plans.",
       "long_description": "\ud835\udc16\ud835\udc21\ud835\udc32 \ud835\udc30\ud835\udc1e \ud835\udc1b\ud835\udc2e\ud835\udc22\ud835\udc25\ud835\udc2d \ud835\udc2d\ud835\udc21\ud835\udc22\ud835\udc2c:\r\nI (Angel) have had three knee surgeries since my mid-teens and was billed more than $250K for care that should have cost a fraction of that. Fighting those inflated charges was so painful that we set out to build a consumer-facing AI agent to do it for others. In less than five months, we helped sixty patients erase or reduce over $300K from their medical bills.\r\n\r\nThis inspired us to fix the problem farther upstream: stopping bad payments before the patient ever sees a bill. So we launched payment integrity, machine-learning models that audit every medical claim for self-insured employers and health plans in real time.\r\n\r\n\ud835\udc13\ud835\udc21\ud835\udc1e \ud835\udc0f\ud835\udc2b\ud835\udc28\ud835\udc1b\ud835\udc25\ud835\udc1e\ud835\udc26:\r\n\u2022 Self-insured employers waste $60 B+ each year on claims that never should have been paid. Healthcare is the 2nd largest company expense after payroll.\r\n\r\n\u2022 Manual audits are slow and partial: Reviewers focus only on high-dollar claims, letting millions more slip through unnoticed.\r\n\r\n\u2022\u00a0Existing audit software is static: Decades-old rule engines can\u2019t keep pace with evolving codes, contracts, or billing tactics.\r\n\r\n\u2022 Incentives are misaligned: Third-party administrators are paid to process claims, not to police them, so accuracy checks are minimal.\r\n\r\n\ud835\udc0e\ud835\udc2e\ud835\udc2b \ud835\udc12\ud835\udc28\ud835\udc25\ud835\udc2e\ud835\udc2d\ud835\udc22\ud835\udc28\ud835\udc27:\r\nOur models audit medical claims before and after payments have been issued. We catch nuanced billing, coding, and contract errors to save 3-7% on annual claims spend. We work with self-insured employers and health plans.\r\n\r\n\ud835\udc00\ud835\udc1b\ud835\udc28\ud835\udc2e\ud835\udc2d \ud835\udc14\ud835\udc2c:\r\nAngel Onuoha (CEO) and Ahmad Shehu (CTO) have worked together for 4 years. Before Avelis Health they built Zuvy, a Lagos-based fintech company that provided invoice factoring to small businesses. Zuvy was acquired by The BAS Group in 2025.",
-      "website": "https://avelishealth.com",
-      "yc_url": "https://www.ycombinator.com/companies/avelis-health",
+      "website": "https://avelianhealth.com",
+      "yc_url": "https://www.ycombinator.com/companies/avelian-health",
       "yc_batch": "Summer 2025",
       "team_size": 3,
       "stage": "Early",
@@ -7690,35 +7621,6 @@
       ],
       "is_hiring": false,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/79195177640dfecbfedb5a0b006bbe3683aa1f14.png",
-      "sponsorship": null
-    },
-    {
-      "id": "yc-avout",
-      "name": "Avout",
-      "slug": "avout",
-      "one_liner": "Financing the physical buildout of the American frontier",
-      "long_description": "Avout finances equipment for physical AI companies, starting with robot fleets, data centers, and data receivables.\r\n\r\nHardware startups pay for machines with venture equity, the most expensive money they'll raise. We package each deal so lenders can price it, match it to the right fund, and run it to close. Every deal adds to the record of how these machines perform, default and recover, which no lender has today.\r\n\r\nWe have 3 live deals for $7, $10M in LOIs from capital providers, and our first $1.5M term sheet for a data center company. \r\n\r\nArtem founded FarmTogether (YC W'18 accepted) and made farmland investable: $220M across 50 deals and 2,000 investors. FarmTogether is acting as our first capital partner where it has access to 40,000 potential investors (HNWI, FO, RIAs). Before that he invested at Ontario Teachers' Pension Plan. Cody built banking and payments systems at Interac, Moneris and TD Bank.",
-      "website": "https://www.avoutcapital.com",
-      "yc_url": "https://www.ycombinator.com/companies/avout",
-      "yc_batch": "Fall 2026",
-      "team_size": 2,
-      "stage": "Early",
-      "status": "Active",
-      "industries": [
-        "Fintech"
-      ],
-      "tags": [
-        "Fintech",
-        "Hard Tech",
-        "Hardware",
-        "Data Science",
-        "Lending"
-      ],
-      "locations": [
-        "New York City, NY, USA"
-      ],
-      "is_hiring": false,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/05baf08f913ac1b26e529d99ba1ec594c8e02576.png",
       "sponsorship": null
     },
     {
@@ -7819,6 +7721,7 @@
       "tags": [
         "Health Tech",
         "Medical Devices",
+        "Biotech",
         "Healthcare"
       ],
       "locations": [
@@ -7866,7 +7769,7 @@
       "yc_batch": "Summer 2019",
       "team_size": 50,
       "stage": "Early",
-      "status": "Active",
+      "status": "Acquired",
       "industries": [
         "Real Estate and Construction"
       ],
@@ -8296,35 +8199,6 @@
       ],
       "is_hiring": false,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/a1940cbdacec83b1df06f778aab51ef87295bad3.png",
-      "sponsorship": null
-    },
-    {
-      "id": "yc-bravi",
-      "name": "Bravi",
-      "slug": "bravi",
-      "one_liner": "AI operating system for home improvement manufacturers",
-      "long_description": "Bravi helps manufacturers of windows, doors, and other home improvement products turn fragmented technical and commercial data into tools their teams can use instantly. \r\n\r\nOur AI platform helps sales, customer service, and field teams answer technical questions, configure complex products, generate quotes, and retrieve order information by connecting to existing documentation, catalogs, ERP, CRM, and pricing systems.\r\n\r\nBravi is already live with leading installers and manufacturers across Europe and the US, turning missed demand into revenue.",
-      "website": "https://www.bravi.app/",
-      "yc_url": "https://www.ycombinator.com/companies/bravi",
-      "yc_batch": "Fall 2025",
-      "team_size": 8,
-      "stage": "Early",
-      "status": "Active",
-      "industries": [
-        "B2B"
-      ],
-      "tags": [
-        "B2B",
-        "Manufacturing",
-        "Automation",
-        "Home Services",
-        "AI Assistant"
-      ],
-      "locations": [
-        "New York City, NY, USA"
-      ],
-      "is_hiring": false,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/293f67239064e77044472c7d1555aed47f6899c7.png",
       "sponsorship": null
     },
     {
@@ -8852,6 +8726,36 @@
       "sponsorship": null
     },
     {
+      "id": "yc-cedana",
+      "name": "Cedana",
+      "slug": "cedana",
+      "one_liner": "Fast, reliable, reproducible AI with GPU live migration",
+      "long_description": "Cedana (YC S23) brings hyperscaler and frontier-lab orchestration capabilities for AI workflows. Our core capability is live migration for CPUs and GPUs workloads. This increases cost savings up to 80%, accelerates time to first token 2-10x, and enables stateful reliability of training jobs even through catastrophic GPU failures. We've integrated our solution into K8s, and support Kueue and Slurm for training distributed jobs, and Kserve for serving inference.  \u00a0 \r\n\r\nOpenAI, Meta and Microsoft have flavors of these capabilities internally and we\u2019re bringing them to everyone.\u00a0\r\n\r\nOur vision is to transform cloud compute into a real-time, arbitraged commodity.\u00a0\r\n\r\nhttps://www.cedana.ai",
+      "website": "https://cedana.ai",
+      "yc_url": "https://www.ycombinator.com/companies/cedana",
+      "yc_batch": "Summer 2023",
+      "team_size": 5,
+      "stage": "Early",
+      "status": "Active",
+      "industries": [
+        "B2B",
+        "Infrastructure"
+      ],
+      "tags": [
+        "Deep Learning",
+        "Developer Tools",
+        "Cloud Computing",
+        "Infrastructure",
+        "AI"
+      ],
+      "locations": [
+        "New York City, NY, USA; Remote"
+      ],
+      "is_hiring": false,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/765d8a1a78a1c5939f354a26be87d3c1c1696290.png",
+      "sponsorship": null
+    },
+    {
       "id": "yc-cerebrium",
       "name": "Cerebrium",
       "slug": "cerebrium",
@@ -8926,6 +8830,33 @@
       ],
       "is_hiring": false,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/180f52381396ddece16d163f3ca2e8585f872871.png",
+      "sponsorship": null
+    },
+    {
+      "id": "yc-channel3",
+      "name": "Channel3",
+      "slug": "channel3",
+      "one_liner": "Database of every product on the internet",
+      "long_description": "Channel3 is building a database of every product on the internet.\r\n\r\nGoogle and OpenAI maintain vast product graphs, but keep that valuable data to themselves. Channel3 gives every developer access, opening a world of possibility for new shopping experiences across any vertical. For instance, developers could build AI fashion stylists or give their agents shopping capabilities.\r\n\r\nWe don\u2019t just collect product data; we actually understand it. With the latest image classification and reasoning models, we can match products across merchants\u2014even when listings and images differ\u2014recognize variants, and surface the perfect matches for every search. As we grow, we\u2019ll capture unique insights into what users want, click, and buy.\r\n\r\nAs AI models get smarter and cheaper, our flywheel accelerates: our catalog will improve, and it will be even easier for developers and vibe-coders to build on our infrastructure. To further incentivize building on Channel3, we provide built-in monetization; developers earn commissions on sales they drive.\r\n\r\nAlex discovered this need while building an AI tutor that could recommend products and earn affiliate revenue. When no solution existed, he persuaded his smartest friend from Duke and former co-founder George to leave Palantir and build Channel3 together.",
+      "website": "https://trychannel3.com",
+      "yc_url": "https://www.ycombinator.com/companies/channel3",
+      "yc_batch": "Summer 2025",
+      "team_size": 5,
+      "stage": "Early",
+      "status": "Active",
+      "industries": [
+        "B2B",
+        "Retail"
+      ],
+      "tags": [
+        "E-commerce",
+        "AI"
+      ],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": false,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/68ab8f3604e8e37628ae61b0f2bc76124389ada3.png",
       "sponsorship": null
     },
     {
@@ -9556,7 +9487,7 @@
         "New York City, NY, USA; Remote"
       ],
       "is_hiring": false,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/669230895e9a350309e4b696d01d846593838da1.png",
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/65079743757b7a74c894e399a82a9f19d2ba970e.png",
       "sponsorship": null
     },
     {
@@ -10083,7 +10014,7 @@
       "slug": "degrees-of-freedom",
       "one_liner": "DoF provides a high quality, affordable higher education alternative.",
       "long_description": "Degrees of Freedom offers a high-quality, low-cost degree, by blending virtual and traditional college models. Our students learn on-campus, and online on-line, and in-VR from diverse Ivy League professors and master teachers-- all at the cost of the Pell Grant\r\n",
-      "website": "https://www.DegreesOfFreedom.org",
+      "website": "",
       "yc_url": "https://www.ycombinator.com/companies/degrees-of-freedom",
       "yc_batch": "Winter 2021",
       "team_size": 7,
@@ -10214,12 +10145,12 @@
       "id": "yc-docsum",
       "name": "Docsum",
       "slug": "docsum",
-      "one_liner": "AI contract repository",
+      "one_liner": "AI Legal Intelligence Platform",
       "long_description": "Docsum is a contract intelligence platform designed for legal and finance teams. Using AI, Docsum extracts critical data like renewal dates, obligations, and more into a searchable database. The platform is fully customizable with features like custom field reporting, alerts, and playbook-powered redlining. Getting started is simple\u2014upload contracts or connect Docsum to tools like Google Drive, DocuSign, and more.",
       "website": "https://www.docsum.ai/",
       "yc_url": "https://www.ycombinator.com/companies/docsum",
       "yc_batch": "Summer 2023",
-      "team_size": 4,
+      "team_size": 6,
       "stage": "Early",
       "status": "Active",
       "industries": [
@@ -10353,6 +10284,33 @@
       ],
       "is_hiring": false,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/9ced7b33328e934d0dba3f16b4bd312b431da86b.png",
+      "sponsorship": null
+    },
+    {
+      "id": "yc-edenhq",
+      "name": "Eden",
+      "slug": "edenhq",
+      "one_liner": "AI deployment for regulated industries",
+      "long_description": "Eden deploys AI for law firms, healthcare organizations, financial institutions, and aerospace and defense companies. Our engineers work with your team to find where work stalls. We build AI into the tools you already use, test it against the cases your experts find hardest, and deploy it in your cloud or on your own servers.",
+      "website": "https://www.edenhq.com/",
+      "yc_url": "https://www.ycombinator.com/companies/edenhq",
+      "yc_batch": "Summer 2025",
+      "team_size": 2,
+      "stage": "Early",
+      "status": "Active",
+      "industries": [
+        "B2B"
+      ],
+      "tags": [
+        "B2B",
+        "Enterprise",
+        "AI"
+      ],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": false,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/d391bd9aaa208499226fb5ea66c6b0942ce580b3.png",
       "sponsorship": null
     },
     {
@@ -10584,7 +10542,7 @@
       "name": "Evergrove",
       "slug": "evergrove",
       "one_liner": "Instant healthcare for all, starting with work comp",
-      "long_description": "We've built voice agents for the largest work comp managed care orgs and specialist PT networks in the country, making >500K calls annually and accelerating the speed at which they coordinate care. On average, our customers see a 40% increase in workflow completion, 10x decrease in cycle times, and >60% reduction in cost.\r\n\r\nWe think voice agents are the starting point for solving slow and fragmented care coordination in this market. Companies that manage an injured worker's care rely on short-staffed contact centres and archaic methods of info exchange: phone, fax, and email. Every delay along the path of care leads to slower rehab of the injured worker, lower throughput for providers, and higher expense for the insurer/employer.",
+      "long_description": "We've built voice agents for the largest work comp managed care orgs and specialist PT networks in the country, making >1MK calls annually and accelerating the speed at which they coordinate care. On average, our customers see a 40% increase in workflow completion, 10x decrease in cycle times, and >60% reduction in cost.\r\n\r\nWe think voice agents are the starting point for solving slow and fragmented care coordination in this market. Companies that manage an injured worker's care rely on short-staffed contact centres and archaic methods of info exchange: phone, fax, and email. Every delay along the path of care leads to slower rehab of the injured worker, lower throughput for providers, and higher expense for the insurer/employer.",
       "website": "https://www.evergrovelabs.com/",
       "yc_url": "https://www.ycombinator.com/companies/evergrove",
       "yc_batch": "Summer 2026",
@@ -10893,7 +10851,7 @@
       "website": "https://www.fernstone.com",
       "yc_url": "https://www.ycombinator.com/companies/fernstone",
       "yc_batch": "Fall 2025",
-      "team_size": 5,
+      "team_size": 7,
       "stage": "Early",
       "status": "Active",
       "industries": [
@@ -10935,34 +10893,6 @@
       ],
       "is_hiring": false,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/e7118ffc006ccecf44fec5c8d5c5268024216181.png",
-      "sponsorship": null
-    },
-    {
-      "id": "yc-financial-datasets",
-      "name": "Financial Datasets",
-      "slug": "financial-datasets",
-      "one_liner": "Connect your agent to the stock market ",
-      "long_description": "Financial Datasets is an applied AI research lab building search and data infrastructure for agents, starting with financial markets.\r\n\r\nWe turn filings, company disclosures, and market data into structured, searchable information - helping agents find relevant facts, answer financial questions, and monitor markets in real time.\r\n\r\nFor 40 years, market data was built for people reading screens. We're rebuilding it for agents that research every company, all day, across the world.",
-      "website": "https://financialdatasets.ai/",
-      "yc_url": "https://www.ycombinator.com/companies/financial-datasets",
-      "yc_batch": "Summer 2026",
-      "team_size": null,
-      "stage": "Early",
-      "status": "Active",
-      "industries": [
-        "B2B"
-      ],
-      "tags": [
-        "Fintech",
-        "Investing",
-        "AI",
-        "Stocks"
-      ],
-      "locations": [
-        "New York City, NY, USA"
-      ],
-      "is_hiring": false,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/4b4bdae68fdd8f9d994fab11fca6b30709eb7e7c.png",
       "sponsorship": null
     },
     {
@@ -11082,7 +11012,7 @@
       "website": "https://www.floracene.com/",
       "yc_url": "https://www.ycombinator.com/companies/floracene",
       "yc_batch": "Summer 2026",
-      "team_size": 2,
+      "team_size": 3,
       "stage": "Early",
       "status": "Active",
       "industries": [
@@ -11358,29 +11288,6 @@
       ],
       "is_hiring": false,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/6a0e44a284fbf9372e200c9a16cf04766252f9be.png",
-      "sponsorship": null
-    },
-    {
-      "id": "yc-fractal-labs",
-      "name": "Fractal Labs",
-      "slug": "fractal-labs",
-      "one_liner": "",
-      "long_description": "",
-      "website": "https://fractal-labs.gg/",
-      "yc_url": "https://www.ycombinator.com/companies/fractal-labs",
-      "yc_batch": "Winter 2024",
-      "team_size": 4,
-      "stage": "Early",
-      "status": "Active",
-      "industries": [
-        "Consumer"
-      ],
-      "tags": [],
-      "locations": [
-        "New York City, NY, USA"
-      ],
-      "is_hiring": false,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/62ed66cf02e4f3325860639cb82fd47ea3c68dc0.png",
       "sponsorship": null
     },
     {
@@ -11713,6 +11620,32 @@
       "sponsorship": null
     },
     {
+      "id": "yc-gather-2",
+      "name": "Gather",
+      "slug": "gather-2",
+      "one_liner": "Building a better way to meet online.",
+      "long_description": "Gather is a video chat platform designed to make virtual interactions more human. Our mission is to create opportunity and connection for everyone, no matter where they are. We do this by building the Metaverse, a virtual layer over the physical world where people can work, socialize, and learn. \r\n\r\nSince we launched in May of 2020, Gather has brought millions of people together. We have raised a total of $77 million in Series A and B from Sequoia Capital, Index Ventures, and more. We\u2019re a small, friendly team based out of a state-of-the-art virtual office, where you can work whenever and wherever suits you. Come join us!\r\n\r\nhttps://www.fastcompany.com/90692692/gather-inclusive-metaverse-vr",
+      "website": "https://www.gather.town/",
+      "yc_url": "https://www.ycombinator.com/companies/gather-2",
+      "yc_batch": "Summer 2019",
+      "team_size": 60,
+      "stage": "Early",
+      "status": "Acquired",
+      "industries": [
+        "Consumer",
+        "Social"
+      ],
+      "tags": [
+        "Metaverse"
+      ],
+      "locations": [
+        "New York City, NY, USA; San Francisco, CA, USA; Remote"
+      ],
+      "is_hiring": false,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/7861de884111e3c22dce9bd8a25a30fafb7149ec.png",
+      "sponsorship": null
+    },
+    {
       "id": "yc-gauss",
       "name": "Gauss",
       "slug": "gauss",
@@ -11963,31 +11896,6 @@
       ],
       "is_hiring": false,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/d1c76d50e7b1ba3c361d312f4e312c3e5f8f54b3.png",
-      "sponsorship": null
-    },
-    {
-      "id": "yc-godpack",
-      "name": "Godpack",
-      "slug": "godpack",
-      "one_liner": "Internet money.",
-      "long_description": "",
-      "website": "http://godpack.com",
-      "yc_url": "https://www.ycombinator.com/companies/godpack",
-      "yc_batch": "Winter 2027",
-      "team_size": 3,
-      "stage": "Early",
-      "status": "Active",
-      "industries": [
-        "Consumer"
-      ],
-      "tags": [
-        "Consumer"
-      ],
-      "locations": [
-        "New York City, NY, USA"
-      ],
-      "is_hiring": false,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/efed4a76a2a7ec64512d28d0184feb711e11215b.png",
       "sponsorship": null
     },
     {
@@ -12333,6 +12241,33 @@
       "sponsorship": null
     },
     {
+      "id": "yc-hazel-2",
+      "name": "Hazel",
+      "slug": "hazel-2",
+      "one_liner": "AI-enabled procurement for government",
+      "long_description": "Hazel builds AI-powered procurement software for U.S. state, local, and federal government agencies. We automate the full procurement process including requirements generation, market research, solicitation drafting, and proposal evaluation. Agencies use Hazel to save time and money while improving compliance.",
+      "website": "https://hazelai.com",
+      "yc_url": "https://www.ycombinator.com/companies/hazel-2",
+      "yc_batch": "Winter 2024",
+      "team_size": 7,
+      "stage": "Early",
+      "status": "Active",
+      "industries": [
+        "Government"
+      ],
+      "tags": [
+        "GovTech",
+        "Procurement",
+        "AI"
+      ],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": false,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/27eb77e66d041fd97b3afe3275e43bfa07c30bf6.png",
+      "sponsorship": null
+    },
+    {
       "id": "yc-hellosaurus",
       "name": "Hellosaurus",
       "slug": "hellosaurus",
@@ -12399,7 +12334,7 @@
       "website": "http://www.henry.ai",
       "yc_url": "https://www.ycombinator.com/companies/henry-2",
       "yc_batch": "Summer 2024",
-      "team_size": 20,
+      "team_size": 10,
       "stage": "Growth",
       "status": "Active",
       "industries": [
@@ -12647,7 +12582,7 @@
       "slug": "hivy",
       "one_liner": "An end-to-end platform for office management. We enable office\u2026",
       "long_description": "Hivy is a task management tool for office operations teams and helpdesk system for employees. The platform enables office managers to collect employee requests, manage projects, assign tasks and notify employees when their requests have been completed.\r\n\r\nHivy was acquired by Managed by Q in 2017. ",
-      "website": "https://hivyapp.com",
+      "website": "",
       "yc_url": "https://www.ycombinator.com/companies/hivy",
       "yc_batch": "Winter 2017",
       "team_size": 0,
@@ -12984,7 +12919,7 @@
       "yc_batch": "Winter 2020",
       "team_size": 5,
       "stage": "Early",
-      "status": "Active",
+      "status": "Acquired",
       "industries": [
         "Healthcare",
         "Diagnostics"
@@ -13346,10 +13281,10 @@
         "Engineering, Product and Design"
       ],
       "tags": [
+        "AIOps",
         "Developer Tools",
-        "Productivity",
-        "Data Engineering",
-        "Automation",
+        "Collaboration",
+        "No-code",
         "AI"
       ],
       "locations": [
@@ -13638,7 +13573,7 @@
       "name": "Legacy",
       "slug": "legacy",
       "one_liner": "Legacy helps you test, improve, and freeze your sperm",
-      "long_description": "**TL;DR:** \r\n\r\nLegacy (YC S19) is a startup focused on the fast-growing field of fertility and family planning. Founded at Harvard, the company has now raised $40M from leading investors like FirstMark Capital, Bain Capital Ventures, Section 32, Tribe Capital, and even celebrities like Justin Bieber, The Weeknd, and others. \r\n\r\n**What we're doing**\r\n\r\nWe aim to change the outdated view that fertility is a \"women's issue\" by creating an accessible, affordable product for men & people with sperm. This includes everything from a mail-in kit for sperm testing & sperm freezing, personalized sperm improvement products, tele-health, DNA fragmentation analysis, supplements, and more.\r\n\r\n**Why are we the leader?** \r\n\r\nThe company was founded at Harvard by a team of healthcare and fertility experts. We obsess about talent density and have out-executed our competitors over the past few years. Beyond our D2C channel, we've also unlocked:\r\n\r\n1. Nationwide insurance coverage (10M+ lives)\r\n2. Military contracts (Including the Navy SEALs and 15M+ veterans)\r\n3. Employer offerings (Working with the top fertility benefit providers)\r\n\r\n**Tell me about the team** \r\n\r\nWe're a team of about 30, extremely diverse (majority female, majority immigrants, strong LGBQTIA+ representation, age range of 25-65), and very values driven. Our 5 values are customer centricity, reliability, kindness, openness, and winning. \r\n\r\nLearn more about our values here:\r\nhttps://khaled-legacy.medium.com/legacys-values-and-why-they-matter-db116539d3da\r\n\r\nLearn more about our workplace here:\r\nhttps://khaled-legacy.medium.com/how-and-why-legacy-is-reinventing-workplace-benefits-9e5fda6cb863\r\n\r\nRead about our mission to humanize the path to parenthood:\r\nhttps://khaled-legacy.medium.com/how-and-why-legacy-is-reinventing-workplace-benefits-9e5fda6cb863\r\n\r\nLearn more about sperm and why it matters here:\r\ndocsend.com/view/zkgk7ws",
+      "long_description": "Legacy (Give Legacy, Inc.) is a US male fertility company that offers at-home sperm testing and sperm freezing through mail-in kits. Services include semen analysis, post-vasectomy semen testing, sperm DNA fragmentation testing and long-term sperm freezing (cryopreservation).\r\n\r\nLegacy was founded at Harvard in 2018 to change the outdated view of fertility as a \"women's issue.\" before joining YC's S19 batch. \r\n\r\nLegacy runs its own andrology lab in Hoboken, New Jersey, which is CLIA-certified for high-complexity testing and COLA-accredited. Legacy holds New York State CLEP approval for semen analysis and sperm DNA fragmentation testing, and a New York State tissue bank license for sperm storage.\r\n\r\nCLIA ID: 31D2285605\r\nCOLA ID: 35243\r\nNY CLEP PFI: 6002\r\n\r\n**What sets Legacy apart**\r\n\r\n- 100,000 samples tested nationwide (we love sperm)\r\n- Trusted by the US military, from the Navy SEALs to veterans served through the VA\r\n- Covered by TRICARE and major insurers in all 50 states, and offered as a benefit by 500+ employers\r\n- The only validated mail-in sperm DNA fragmentation test in the US\r\n- Backed by $50M+ from investors like FirstMark, Bain Capital Ventures, Tribe Capital, and celebrities like Justin Bieber\r\n- Named a Y Combinator Top Company and one of Forbes' America's Best Startup Employers\r\n- Ranked among the Financial Times' Fastest Growing Companies and Business Insider's startups most likely to become unicorns\r\n- \"Default alive\", as a cash-flow positive company\r\n\r\n**Who we serve**\r\n\r\nLegacy works with hundreds of fertility clinics, VA clinics, and IVF centers across the US, in addition to serving the DOD through its new pilot cryopreservation program. Other clients include people trying to conceive, cancer patients, service members and the LGBTQIA+ community.\r\n\r\n--\r\n\r\nLearn more about our values here:\r\nhttps://khaled-legacy.medium.com/legacys-values-and-why-they-matter-db116539d3da\r\n\r\nLearn more about our workplace here:\r\nhttps://khaled-legacy.medium.com/how-and-why-legacy-is-reinventing-workplace-benefits-9e5fda6cb863\r\n\r\nRead about our mission to humanize the path to parenthood:\r\nhttps://khaled-legacy.medium.com/how-and-why-legacy-is-reinventing-workplace-benefits-9e5fda6cb863\r\n\r\nLearn more about sperm and why it matters here:\r\ndocsend.com/view/zkgk7ws",
       "website": "https://www.givelegacy.com",
       "yc_url": "https://www.ycombinator.com/companies/legacy",
       "yc_batch": "Summer 2019",
@@ -14014,8 +13949,8 @@
       "id": "yc-lume",
       "name": "Lume",
       "slug": "lume",
-      "one_liner": "Banking platform purpose-built for healthcare professionals.",
-      "long_description": "Lume is the banking platform purpose-built for healthcare professionals. We offer earned wage access, student loan refinancing, and a career marketplace to help them grow their careers and get more from every paycheck.\n\nLume was acquired by Vivian Health (an NASDAQ: IAC company) in September 2022.",
+      "one_liner": "Career and banking platform for nurses.",
+      "long_description": "Lume is the career and banking platform for nurses. We offer earned wage access, student loan refinancing, and a career marketplace to help them grow their careers and get more from every paycheck.\r\n\r\nLume was acquired by Vivian Health (an NASDAQ: IAC company) in September 2022.",
       "website": "https://www.uselume.com",
       "yc_url": "https://www.ycombinator.com/companies/lume",
       "yc_batch": "Summer 2020",
@@ -14948,34 +14883,6 @@
       "sponsorship": null
     },
     {
-      "id": "yc-nephrogen",
-      "name": "Nephrogen",
-      "slug": "nephrogen",
-      "one_liner": "Curative genetic medicines for kidney diseases",
-      "long_description": "Nephrogen is a Stanford biotech spin-out developing curative genetic medicines for kidney and pancreatic diseases. Kidney disease alone affects 1 in 7 Americans, and neither indication has any approved gene-based therapies. \r\n\r\nNephrogen's underlying platform combines AI and high-throughput screening to engineer safer, more efficient, and less expensive gene delivery vehicles for reaching the kidney and pancreas, and has attracted non-dilutive funding from seven major pharmaceutical companies including Merck KGaA, Novartis, and Bristol Myers Squibb.",
-      "website": "http://www.nephrogenbiotech.com",
-      "yc_url": "https://www.ycombinator.com/companies/nephrogen",
-      "yc_batch": "Summer 2020",
-      "team_size": 5,
-      "stage": "Early",
-      "status": "Active",
-      "industries": [
-        "Healthcare",
-        "Therapeutics"
-      ],
-      "tags": [
-        "Gene Therapy",
-        "CRISPR",
-        "Biotech"
-      ],
-      "locations": [
-        "New York City, NY, USA"
-      ],
-      "is_hiring": false,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/ce4f8b04c9fefa06f0088d04f45b91af1e3fe8aa.png",
-      "sponsorship": null
-    },
-    {
       "id": "yc-neptyne",
       "name": "Neptyne",
       "slug": "neptyne",
@@ -15582,6 +15489,35 @@
       "sponsorship": null
     },
     {
+      "id": "yc-opensteer",
+      "name": "Opensteer",
+      "slug": "opensteer",
+      "one_liner": "Specialized agents for real work",
+      "long_description": "Opensteer creates specialized AI agents in cloud computers that can integrate with anything. Each agent gets customizable browser access, tools, instructions, and guardrails, so it can work 24/7 exactly the way you need.",
+      "website": "https://opensteer.com",
+      "yc_url": "https://www.ycombinator.com/companies/opensteer",
+      "yc_batch": "Summer 2023",
+      "team_size": 1,
+      "stage": "Early",
+      "status": "Active",
+      "industries": [
+        "B2B"
+      ],
+      "tags": [
+        "Robotic Process Automation",
+        "B2B",
+        "API",
+        "Automation",
+        "AI"
+      ],
+      "locations": [
+        "New York City, NY, USA; Remote"
+      ],
+      "is_hiring": false,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/38b0ef5314d328b72aff9a8d9829350f181b5ace.png",
+      "sponsorship": null
+    },
+    {
       "id": "yc-opentrons",
       "name": "Opentrons",
       "slug": "opentrons",
@@ -15618,7 +15554,7 @@
       "website": "https://www.operand.com/",
       "yc_url": "https://www.ycombinator.com/companies/operand",
       "yc_batch": "Winter 2025",
-      "team_size": 8,
+      "team_size": 12,
       "stage": "Growth",
       "status": "Active",
       "industries": [
@@ -16309,7 +16245,7 @@
       "yc_batch": "Summer 2021",
       "team_size": 5,
       "stage": "Early",
-      "status": "Active",
+      "status": "Acquired",
       "industries": [
         "Healthcare",
         "Healthcare Services"
@@ -16792,34 +16728,6 @@
       ],
       "is_hiring": false,
       "logo_url": "/company/thumb/missing.png",
-      "sponsorship": null
-    },
-    {
-      "id": "yc-quotain",
-      "name": "Quotain",
-      "slug": "quotain",
-      "one_liner": "AI sales roleplay built from your real deals",
-      "long_description": "Quotain is AI sales roleplay software for revenue teams. Reps practice the calls they need to win against AI buyers built from your playbook, CRM context, and past calls, from cold calls and discovery to negotiations, buying committees, and screen-share demos. Every session is scored against your methodology, and reps retry the exact moment that slipped. Managers see who is ready and what to coach. Try a free practice call at quotain.com.",
-      "website": "https://quotain.com",
-      "yc_url": "https://www.ycombinator.com/companies/quotain",
-      "yc_batch": "Summer 2025",
-      "team_size": 2,
-      "stage": "Early",
-      "status": "Active",
-      "industries": [
-        "B2B",
-        "Sales"
-      ],
-      "tags": [
-        "Sales",
-        "Sales Enablement",
-        "AI"
-      ],
-      "locations": [
-        "New York City, NY, USA"
-      ],
-      "is_hiring": false,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/37a5e96e86c6ccc42f303588c30f27f31a1fad2d.png",
       "sponsorship": null
     },
     {
@@ -18017,7 +17925,7 @@
       "yc_batch": "Winter 2022",
       "team_size": 25,
       "stage": "Growth",
-      "status": "Active",
+      "status": "Acquired",
       "industries": [
         "B2B",
         "Infrastructure"
@@ -18482,7 +18390,7 @@
       "id": "yc-standard-signal",
       "name": "Standard Signal",
       "slug": "standard-signal",
-      "one_liner": "Hedge fund where AI researches and executes every trade end-to-end",
+      "one_liner": "Quant hedge fund where AI researches and executes every trade.",
       "long_description": "Standard Signal is the first hedge fund that researches and executes trades purely with AI. Our custom models discover and trade on new fundamental truths about the world before humans can.",
       "website": "https://standardsignal.com",
       "yc_url": "https://www.ycombinator.com/companies/standard-signal",
@@ -18494,7 +18402,13 @@
         "Fintech",
         "Asset Management"
       ],
-      "tags": [],
+      "tags": [
+        "Reinforcement Learning",
+        "Finance",
+        "Investing",
+        "Trading",
+        "AI"
+      ],
       "locations": [
         "New York City, NY, USA"
       ],
@@ -18724,6 +18638,30 @@
       ],
       "is_hiring": false,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/aa0aa8a269ab91daa7f1007cbe3b7c767e28dc44.png",
+      "sponsorship": null
+    },
+    {
+      "id": "yc-sweetspot",
+      "name": "Sweetspot",
+      "slug": "sweetspot",
+      "one_liner": "AI for Government Contracting.",
+      "long_description": "Sweetspot is an all-in-one government sales platform, powered by AI. We help businesses find, manage, and respond to government opportunities.\r\n",
+      "website": "https://www.sweetspot.so/",
+      "yc_url": "https://www.ycombinator.com/companies/sweetspot",
+      "yc_batch": "Summer 2023",
+      "team_size": 10,
+      "stage": "Early",
+      "status": "Acquired",
+      "industries": [
+        "B2B",
+        "Engineering, Product and Design"
+      ],
+      "tags": [],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": false,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/fe6baa1904091bdaa3920767037ba84111cedebf.png",
       "sponsorship": null
     },
     {
@@ -19294,6 +19232,35 @@
       "sponsorship": null
     },
     {
+      "id": "yc-tovenai",
+      "name": "TovenAI",
+      "slug": "tovenai",
+      "one_liner": "AI agents for compliance at institutional trading firms",
+      "long_description": "TovenAI builds a platform of AI agents that handle manual, data-intensive work for compliance teams at institutional trading firms, with six agents currently live. Our customers range from specialist firms to large global institutions, with our agents supporting multiple compliance workflows at a top-10 institutional brokerage.\r\n\r\nWith prebuilt connectors to more than 30 systems\u2014including Bloomberg, Cloud9, and NICE Actimize\u2014firms can onboard to our platform and evaluate results using their own data in less than a week.",
+      "website": "https://toven.ai",
+      "yc_url": "https://www.ycombinator.com/companies/tovenai",
+      "yc_batch": "Summer 2026",
+      "team_size": 2,
+      "stage": "Early",
+      "status": "Active",
+      "industries": [
+        "Fintech",
+        "Banking and Exchange"
+      ],
+      "tags": [
+        "Fintech",
+        "Compliance",
+        "Regtech",
+        "AI"
+      ],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": false,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/2b832a1e965bc59dfbc18a9817802870d7264332.png",
+      "sponsorship": null
+    },
+    {
       "id": "yc-toymail",
       "name": "Toymail",
       "slug": "toymail",
@@ -19834,6 +19801,32 @@
       "sponsorship": null
     },
     {
+      "id": "yc-valkai",
+      "name": "Valkai",
+      "slug": "valkai",
+      "one_liner": "Valkai builds agent systems for the life sciences",
+      "long_description": "Valkai deploys agent systems that accelerate the world's largest pharma, biotech, and medical device companies.",
+      "website": "https://www.valkai.com/",
+      "yc_url": "https://www.ycombinator.com/companies/valkai",
+      "yc_batch": "Winter 2025",
+      "team_size": 17,
+      "stage": "Growth",
+      "status": "Active",
+      "industries": [
+        "Healthcare"
+      ],
+      "tags": [
+        "Medical Devices",
+        "Biotech"
+      ],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": false,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/121062e55a8bde25b1939ebfcb44d123ec566fa5.png",
+      "sponsorship": null
+    },
+    {
       "id": "yc-valuemate",
       "name": "ValueMate",
       "slug": "valuemate",
@@ -19960,6 +19953,32 @@
       ],
       "is_hiring": false,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/04042feea68cfa6b3181b5712c149970e24f178f.png",
+      "sponsorship": null
+    },
+    {
+      "id": "yc-verdant",
+      "name": "Verdant",
+      "slug": "verdant",
+      "one_liner": "AI Agents to Make Local Gov Efficient",
+      "long_description": "Verdant sells AI agents to local government to make them more efficient. We're starting with permitting, the highest-volume workflow in local government that requires judgment. \r\n\r\nMany startups fail to sell to government, but not us - we've processed 200+ applications and gone from 0 to 4 paid deployments across 4 states with an average close time of 4 weeks.",
+      "website": "https://www.verdantapp.com/",
+      "yc_url": "https://www.ycombinator.com/companies/verdant",
+      "yc_batch": "Summer 2026",
+      "team_size": 2,
+      "stage": "Early",
+      "status": "Active",
+      "industries": [
+        "Government"
+      ],
+      "tags": [
+        "GovTech",
+        "AI"
+      ],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": false,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/4de79d62c0767417bcc285f4339875d51c92131b.png",
       "sponsorship": null
     },
     {
@@ -20697,6 +20716,29 @@
       ],
       "is_hiring": false,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/2d07ddb576ac56313f5c987b3bb7c2ff770b583a.png",
+      "sponsorship": null
+    },
+    {
+      "id": "yc-fractal-labs",
+      "name": "basalt",
+      "slug": "fractal-labs",
+      "one_liner": "",
+      "long_description": "",
+      "website": "",
+      "yc_url": "https://www.ycombinator.com/companies/fractal-labs",
+      "yc_batch": "Winter 2024",
+      "team_size": 4,
+      "stage": "Early",
+      "status": "Active",
+      "industries": [
+        "Consumer"
+      ],
+      "tags": [],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": false,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/2cae558e80ffde31d823cbbbad52d5d8787776ff.png",
       "sponsorship": null
     },
     {
