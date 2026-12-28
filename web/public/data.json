@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T16:29:05+00:00",
-  "company_count": 768,
+  "generated_at": "2026-12-28T17:25:24+00:00",
+  "company_count": 769,
   "companies": [
     {
       "id": "yc-222",
@@ -196,35 +196,6 @@
       "sponsorship": null
     },
     {
-      "id": "yc-ambral",
-      "name": "Ambral",
-      "slug": "ambral",
-      "one_liner": "Evaluate, fine-tune, and serve AI models on your workloads.",
-      "long_description": "Your AI agents should work better and cost less. Ambral finds where they fail in production, optimizes their performance, then moves each task to the fastest, cheapest model that meets your quality bar. Where it pays off, we train specialist models on your own work.\r\n\r\nIt takes one line of code to connect, and multi-billion dollar enterprises have used Ambral to reduce inference costs by over 70% while improving their performance.\r\n\r\nTeam: \r\nSam (CEO): 2x founder. Led AI at Everly Health and early PM at Wonder (now valued at $9bn). \r\n\r\nJack (CTO): Ex-SpaceX Flight Software Special Projects.",
-      "website": "https://www.ambral.com/",
-      "yc_url": "https://www.ycombinator.com/companies/ambral",
-      "yc_batch": "Summer 2025",
-      "team_size": 5,
-      "stage": "Early",
-      "status": "Active",
-      "industries": [
-        "B2B",
-        "Engineering, Product and Design"
-      ],
-      "tags": [
-        "Developer Tools",
-        "Machine Learning",
-        "Open Source",
-        "AI"
-      ],
-      "locations": [
-        "New York City, NY, USA"
-      ],
-      "is_hiring": true,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/c1261383b7f5f7d5fcba63a49453bf6d9148fcfc.png",
-      "sponsorship": null
-    },
-    {
       "id": "yc-aptdeco",
       "name": "AptDeco",
       "slug": "aptdeco",
@@ -395,6 +366,30 @@
       "sponsorship": null
     },
     {
+      "id": "yc-arzana",
+      "name": "Arzana",
+      "slug": "arzana",
+      "one_liner": "Adaptive AI built for manufacturers",
+      "long_description": "Arzana trains custom models on manufacturers' operational data to automate their quoting, order entry, invoicing, and other repetitive office work. We've saved our customers over $1.5M in avoided staff costs.\r\n\r\nIn the future, we'll expand into shop-floor automation, sending instructions to machinery and robots to produce the orders that our office agents processed. By 2035, we aim to fully automate 10,000 American factories.",
+      "website": "https://www.arzana.com/",
+      "yc_url": "https://www.ycombinator.com/companies/arzana",
+      "yc_batch": "Spring 2026",
+      "team_size": 15,
+      "stage": "Early",
+      "status": "Active",
+      "industries": [
+        "B2B",
+        "Operations"
+      ],
+      "tags": [],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": true,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/7f5c5f58137b685964885cb5b5bbb2e43b20cfda.png",
+      "sponsorship": null
+    },
+    {
       "id": "yc-asha-health",
       "name": "Asha Health",
       "slug": "asha-health",
@@ -415,30 +410,6 @@
       ],
       "is_hiring": true,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/f9b207807766ddb54c949c58111b8ebf208a2c53.png",
-      "sponsorship": null
-    },
-    {
-      "id": "yc-aspect-inc",
-      "name": "Aspect",
-      "slug": "aspect-inc",
-      "one_liner": "Intelligent media storage for creative teams.",
-      "long_description": "Aspect helps creative teams consolidate 5 media tools into one platform. We provide everything a media team needs: file ingest, local file streaming, review and approval, sharing, and archiving. \r\n\r\nAspect workspaces come with an agent that has complete understanding of your asset library including comments and revisions. Ask the agent to complete any task in the background: searching for files, setting up folder structures, labeling and organizing footage, and much more.\r\n\r\nCheck out https://aspect.inc/use-cases to see how different media teams use Aspect to deliver content faster.",
-      "website": "https://aspect.inc",
-      "yc_url": "https://www.ycombinator.com/companies/aspect-inc",
-      "yc_batch": "Fall 2025",
-      "team_size": 3,
-      "stage": "Early",
-      "status": "Active",
-      "industries": [
-        "B2B",
-        "Engineering, Product and Design"
-      ],
-      "tags": [],
-      "locations": [
-        "New York City, NY, USA"
-      ],
-      "is_hiring": true,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/d0d4faa7b1c690e60e92d7e44861ed40561befcf.png",
       "sponsorship": null
     },
     {
@@ -468,35 +439,6 @@
       ],
       "is_hiring": true,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/c55057ac15a637901bedd0c55239dee969af0c01.png",
-      "sponsorship": null
-    },
-    {
-      "id": "yc-assemblyai",
-      "name": "AssemblyAI",
-      "slug": "assemblyai",
-      "one_liner": "The best way to build Voice AI apps",
-      "long_description": "Today\u2019s top Voice AI companies rely on AssemblyAI\u2019s speech-to-text and speech understanding models to launch groundbreaking products fast and to scale with ease.",
-      "website": "https://www.assemblyai.com",
-      "yc_url": "https://www.ycombinator.com/companies/assemblyai",
-      "yc_batch": "Summer 2017",
-      "team_size": 65,
-      "stage": "Growth",
-      "status": "Active",
-      "industries": [
-        "B2B",
-        "Infrastructure"
-      ],
-      "tags": [
-        "Developer Tools",
-        "Speech Recognition",
-        "API",
-        "AI"
-      ],
-      "locations": [
-        "New York City, NY, USA; Remote"
-      ],
-      "is_hiring": true,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/10887edbd9771d54d34bdf7780c6f3cda92e7366.png",
       "sponsorship": null
     },
     {
@@ -622,35 +564,6 @@
       ],
       "is_hiring": true,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/41e4a3c8483aa9a861c7be4030f6eabf0407ad5e.png",
-      "sponsorship": null
-    },
-    {
-      "id": "yc-avout",
-      "name": "Avout",
-      "slug": "avout",
-      "one_liner": "Financing the physical buildout of the American frontier",
-      "long_description": "Avout finances equipment for physical AI companies, starting with robot fleets, data centers, and data receivables.\r\n\r\nHardware startups pay for machines with venture equity, the most expensive money they'll raise. We package each deal so lenders can price it, match it to the right fund, and run it to close. Every deal adds to the record of how these machines perform, default and recover, which no lender has today.\r\n\r\nWe have 3 live deals for $7, $10M in LOIs from capital providers, and our first $1.5M term sheet for a data center company. \r\n\r\nArtem founded FarmTogether (YC W'18 accepted) and made farmland investable: $220M across 50 deals and 2,000 investors. FarmTogether is acting as our first capital partner where it has access to 40,000 potential investors (HNWI, FO, RIAs). Before that he invested at Ontario Teachers' Pension Plan. Cody built banking and payments systems at Interac, Moneris and TD Bank.",
-      "website": "https://www.avoutcapital.com",
-      "yc_url": "https://www.ycombinator.com/companies/avout",
-      "yc_batch": "Fall 2026",
-      "team_size": 2,
-      "stage": "Early",
-      "status": "Active",
-      "industries": [
-        "Fintech"
-      ],
-      "tags": [
-        "Fintech",
-        "Hard Tech",
-        "Hardware",
-        "Data Science",
-        "Lending"
-      ],
-      "locations": [
-        "New York City, NY, USA"
-      ],
-      "is_hiring": true,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/05baf08f913ac1b26e529d99ba1ec594c8e02576.png",
       "sponsorship": null
     },
     {
@@ -1247,7 +1160,7 @@
         "New York City, NY, USA"
       ],
       "is_hiring": true,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/dfcd7979c97f774f10a38a9a706ca6f632e07d98.png",
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/ba184e02e0bac263dcf7441dd145e51eed9dcb15.png",
       "sponsorship": null
     },
     {
@@ -1566,7 +1479,7 @@
       "slug": "cova",
       "one_liner": "Financial infrastructure for family caregiving",
       "long_description": "Millions of Americans already care for someone they love. We're building a world where they can get paid for it, with the technology to make the process simple, the support to help them provide better care, and a model that gives more back to those doing the real work.",
-      "website": "https://cova.care/",
+      "website": "https://carewithcova.com/",
       "yc_url": "https://www.ycombinator.com/companies/cova",
       "yc_batch": "Summer 2026",
       "team_size": 2,
@@ -2511,6 +2424,33 @@
       "sponsorship": null
     },
     {
+      "id": "yc-gauss",
+      "name": "Gauss",
+      "slug": "gauss",
+      "one_liner": "AI agent that helps consumers lower the cost of debt automatically",
+      "long_description": "Gauss is building an AI credit agent that automatically lowers the cost of consumers\u2019 debt.\r\n\r\nThe product connects to a user\u2019s credit profile, continuously monitors balances and available offers, and executes refinances or restructurings when it can materially improve terms.\r\n\r\nFor credit card debt, Gauss can track and automatically pay off any expensive balance on connected cards from an instantly originated line of credit, saving users thousands of dollars on interest charges and helping them pay off faster.",
+      "website": "https://gauss.money",
+      "yc_url": "https://www.ycombinator.com/companies/gauss",
+      "yc_batch": "Winter 2022",
+      "team_size": 16,
+      "stage": "Early",
+      "status": "Active",
+      "industries": [
+        "Fintech",
+        "Consumer Finance"
+      ],
+      "tags": [
+        "Fintech",
+        "Consumer"
+      ],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": true,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/47cb34b7397c027f788b4eed1a3ea9abfcb1c1df.png",
+      "sponsorship": null
+    },
+    {
       "id": "yc-giveffect",
       "name": "Giveffect",
       "slug": "giveffect",
@@ -3284,8 +3224,8 @@
       "id": "yc-liveflow",
       "name": "LiveFlow",
       "slug": "liveflow",
-      "one_liner": "The Unified AI-ERP & FP&A Platform",
-      "long_description": "LiveFlow is the unified AI-ERP & FP&A platform.\r\n\r\nWe're on a mission to transform the $200B+ accounting & finance industry by replacing the fragmented, legacy finance stack with one intelligent system \u2014 eliminating the manual operational work for accounting & finance teams.\r\n\r\nServing +6,000 businesses. \r\n\r\nHQ in New York, with team members around the globe. ",
+      "one_liner": "The agentic accounting & FP&A platform for QuickBooks",
+      "long_description": "LiveFlow is the agentic accounting and FP&A platform for QuickBooks.\r\nAccounting firms and finance teams use LiveFlow for live financial reporting and multi-entity consolidation in Excel, Google Sheets and dashboards.\r\n\r\nNow AI agents can do the work too. LiveFlow connects Claude, ChatGPT and other agents to QuickBooks Online with two-way sync. Flow Control sets what each agent can see, change and approve, so only approved changes reach the books.\r\n\r\nMore than 5,000 companies are connected to LiveFlow.\r\n\r\nBacked by Valar Ventures, YC, Seedcamp, WndrCo and Moonfire.\r\n\r\nHQ in New York, with team members around the globe.",
       "website": "https://www.liveflow.com",
       "yc_url": "https://www.ycombinator.com/companies/liveflow",
       "yc_batch": "Winter 2021",
@@ -4275,34 +4215,6 @@
       "sponsorship": null
     },
     {
-      "id": "yc-pennant",
-      "name": "Pennant",
-      "slug": "pennant",
-      "one_liner": "The World Model for Corporate Governance",
-      "long_description": "Led by former institutional proxy voters and technologists with a collective 20+ years of experience, Pennant gives institutional investors, public companies, and corporate advisors voting and governance intelligence to act on their own principles at scale.",
-      "website": "https://www.getpennant.ai",
-      "yc_url": "https://www.ycombinator.com/companies/pennant",
-      "yc_batch": "Summer 2026",
-      "team_size": 2,
-      "stage": "Early",
-      "status": "Active",
-      "industries": [
-        "Fintech",
-        "Asset Management"
-      ],
-      "tags": [
-        "Fintech",
-        "Investing",
-        "AI"
-      ],
-      "locations": [
-        "New York City, NY, USA"
-      ],
-      "is_hiring": true,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/7fbb4be6497bcd38a1210a0561cf3eb84422ab32.png",
-      "sponsorship": null
-    },
-    {
       "id": "yc-per-diem",
       "name": "Per Diem",
       "slug": "per-diem",
@@ -4589,13 +4501,13 @@
       "id": "yc-prosper",
       "name": "Prosper",
       "slug": "prosper",
-      "one_liner": "AI Phone Agents for Healthcare Operations",
-      "long_description": "Prosper builds AI phone agents for healthcare providers. Our agents automate manual, time-intensive workflows like patient scheduling, balance reminders, claims status checks, benefit verification, and prior authorizations. We integrate with 80+ EHRs, go live in 3 weeks, and offer a no-code interface for customization.\r\n\r\nToday, Prosper handles thousands of daily calls for dozens of providers, reducing costs by 50% and tripling productivity. We\u2019re building the AI-first operating system for healthcare to eliminate the $200B lost to administrative overhead every year.",
+      "one_liner": "AI that turns patient demand into revenue growth",
+      "long_description": "Prosper AI is the AI workforce that turns patient demand into practice growth. It connects patient access and reimbursement across the front and back office\u2014from scheduling and patient outreach to benefits verification, prior authorization, claims follow-up and patient billing. By handling patient and payer conversations directly within practice workflows, Prosper AI helps practice leaders grow appointment volume, protect reimbursements and recover outstanding revenue\u2014giving their teams more time to focus on care. Prosper AI is live in 150+ outpatient groups and covers 150,000+ providers across more than 27 medical specialties, with deep integrations across athenahealth, ModMed, Veradigm, ECW, ImagineSoftware and other leading EHRs. Founded in 2023 by Xavier de Gracia and Josep Mingot, Prosper AI is backed by a16z, Emergence Capital, and Y Combinator and headquartered in New York. Learn more at getprosper.ai.",
       "website": "https://www.getprosper.ai?utm_source=yc&utm_medium=directory&utm_campaign=yc_directory",
       "yc_url": "https://www.ycombinator.com/companies/prosper",
       "yc_batch": "Summer 2023",
       "team_size": 60,
-      "stage": "Early",
+      "stage": "Growth",
       "status": "Active",
       "industries": [
         "B2B"
@@ -4610,7 +4522,7 @@
         "New York City, NY, USA"
       ],
       "is_hiring": true,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/dbf5a3fe66d78955d591f3cbd3eee3f1635749ff.png",
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/d49aafb23b955a9e3cd38030a03b2ae5553d8cf8.png",
       "sponsorship": null
     },
     {
@@ -6649,6 +6561,30 @@
       "sponsorship": null
     },
     {
+      "id": "yc-anoria",
+      "name": "ANORIA",
+      "slug": "anoria",
+      "one_liner": "The first wearable that reads your emotions to enhance your EQ. ",
+      "long_description": "We've spent decades tracking everything. Sleep. Recovery. Steps. All proxies for how we feel. Performance is 90% mental. And yet no one has built the feedback loop for our emotions. We close that loop by designing a device that understands how you feel, tells you why, and what you can do about it. Emotional intelligence becomes trainable, so you can better connect and create with those around you.",
+      "website": "https://www.anoria.com",
+      "yc_url": "https://www.ycombinator.com/companies/anoria",
+      "yc_batch": "Spring 2026",
+      "team_size": 5,
+      "stage": "Early",
+      "status": "Active",
+      "industries": [
+        "Consumer",
+        "Consumer Electronics"
+      ],
+      "tags": [],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": false,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/da4a14a3baf739d13d28c4b5fd536756215a6801.png",
+      "sponsorship": null
+    },
+    {
       "id": "yc-abacus",
       "name": "Abacus",
       "slug": "abacus",
@@ -7062,6 +6998,36 @@
       "sponsorship": null
     },
     {
+      "id": "yc-ambral",
+      "name": "Ambral",
+      "slug": "ambral",
+      "one_liner": "Evaluate, fine-tune, and serve AI models on your workloads.",
+      "long_description": "Your AI agents should work better and cost less. Ambral finds where they fail in production, optimizes their performance, then moves each task to the fastest, cheapest model that meets your quality bar. Where it pays off, we train specialist models on your own work.\r\n\r\nIt takes one line of code to connect, and multi-billion dollar enterprises have used Ambral to reduce inference costs by over 70% while improving their performance.\r\n\r\nTeam: \r\nSam (CEO): 2x founder. Led AI at Everly Health and early PM at Wonder (now valued at $9bn). \r\n\r\nJack (CTO): Ex-SpaceX Flight Software Special Projects.",
+      "website": "https://www.ambral.com/",
+      "yc_url": "https://www.ycombinator.com/companies/ambral",
+      "yc_batch": "Summer 2025",
+      "team_size": 5,
+      "stage": "Early",
+      "status": "Active",
+      "industries": [
+        "B2B",
+        "Engineering, Product and Design"
+      ],
+      "tags": [
+        "Developer Tools",
+        "Machine Learning",
+        "Reinforcement Learning",
+        "Open Source",
+        "AI"
+      ],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": false,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/c1261383b7f5f7d5fcba63a49453bf6d9148fcfc.png",
+      "sponsorship": null
+    },
+    {
       "id": "yc-amera",
       "name": "Amera",
       "slug": "amera",
@@ -7118,8 +7084,8 @@
       "id": "yc-anana",
       "name": "Anana",
       "slug": "anana",
-      "one_liner": "AI Workspace for Hospitality Commercial Teams",
-      "long_description": "Anana is an AI workspace for hospitality commercial teams. It connects bookings, calls, chats, emails, market intelligence, and hotel knowledge so teams can see demand earlier, understand what is driving it, and take action in the tools they already use. Built for hotel groups and management companies, Anana gives revenue, sales, marketing, and operations teams one place to work from the same commercial context.",
+      "one_liner": "Agentic travel commerce for hotels",
+      "long_description": "Anana is the agentic travel commerce infrastructure for hotels. We connect a hotel's live inventory, rates, policies, and PMS directly to AI personal assistants like Muse, Dots, Duet, Instinct, Gemini, and the agents that come next \u2014 so travelers can discover, plan, and book direct without intermediaries. Built for independent hotels, resorts, and hotel groups, Anana keeps every booking direct and gives properties full ownership of pricing, checkout, and the guest relationship.",
       "website": "https://getanana.com",
       "yc_url": "https://www.ycombinator.com/companies/anana",
       "yc_batch": "Spring 2025",
@@ -7462,27 +7428,27 @@
       "sponsorship": null
     },
     {
-      "id": "yc-arzana",
-      "name": "Arzana",
-      "slug": "arzana",
-      "one_liner": "Adaptive AI built for manufacturers",
-      "long_description": "Arzana trains custom models on manufacturers' operational data to automate their quoting, order entry, invoicing, and other repetitive office work. We've saved our customers over $1.5M in avoided staff costs.\r\n\r\nIn the future, we'll expand into shop-floor automation, sending instructions to machinery and robots to produce the orders that our office agents processed. By 2035, we aim to fully automate 10,000 American factories.",
-      "website": "https://www.arzana.com/",
-      "yc_url": "https://www.ycombinator.com/companies/arzana",
-      "yc_batch": "Spring 2026",
-      "team_size": 15,
+      "id": "yc-aspect-inc",
+      "name": "Aspect",
+      "slug": "aspect-inc",
+      "one_liner": "Intelligent media storage for creative teams.",
+      "long_description": "Aspect helps creative teams consolidate 5 media tools into one platform. We provide everything a media team needs: file ingest, local file streaming, review and approval, sharing, and archiving. \r\n\r\nAspect workspaces come with an agent that has complete understanding of your asset library including comments and revisions. Ask the agent to complete any task in the background: searching for files, setting up folder structures, labeling and organizing footage, and much more.\r\n\r\nCheck out https://aspect.inc/use-cases to see how different media teams use Aspect to deliver content faster.",
+      "website": "https://aspect.inc",
+      "yc_url": "https://www.ycombinator.com/companies/aspect-inc",
+      "yc_batch": "Fall 2025",
+      "team_size": 3,
       "stage": "Early",
       "status": "Active",
       "industries": [
         "B2B",
-        "Operations"
+        "Engineering, Product and Design"
       ],
       "tags": [],
       "locations": [
         "New York City, NY, USA"
       ],
       "is_hiring": false,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/7f5c5f58137b685964885cb5b5bbb2e43b20cfda.png",
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/d0d4faa7b1c690e60e92d7e44861ed40561befcf.png",
       "sponsorship": null
     },
     {
@@ -7699,6 +7665,35 @@
       ],
       "is_hiring": false,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/79195177640dfecbfedb5a0b006bbe3683aa1f14.png",
+      "sponsorship": null
+    },
+    {
+      "id": "yc-avout",
+      "name": "Avout",
+      "slug": "avout",
+      "one_liner": "Financing the physical buildout of the American frontier",
+      "long_description": "Avout finances equipment for physical AI companies, starting with robot fleets, data centers, and data receivables.\r\n\r\nHardware startups pay for machines with venture equity, the most expensive money they'll raise. We package each deal so lenders can price it, match it to the right fund, and run it to close. Every deal adds to the record of how these machines perform, default and recover, which no lender has today.\r\n\r\nWe have 3 live deals for $7, $10M in LOIs from capital providers, and our first $1.5M term sheet for a data center company. \r\n\r\nArtem founded FarmTogether (YC W'18 accepted) and made farmland investable: $220M across 50 deals and 2,000 investors. FarmTogether is acting as our first capital partner where it has access to 40,000 potential investors (HNWI, FO, RIAs). Before that he invested at Ontario Teachers' Pension Plan. Cody built banking and payments systems at Interac, Moneris and TD Bank.",
+      "website": "https://www.avoutcapital.com",
+      "yc_url": "https://www.ycombinator.com/companies/avout",
+      "yc_batch": "Fall 2026",
+      "team_size": 2,
+      "stage": "Early",
+      "status": "Active",
+      "industries": [
+        "Fintech"
+      ],
+      "tags": [
+        "Fintech",
+        "Hard Tech",
+        "Hardware",
+        "Data Science",
+        "Lending"
+      ],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": false,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/05baf08f913ac1b26e529d99ba1ec594c8e02576.png",
       "sponsorship": null
     },
     {
@@ -10267,8 +10262,8 @@
       "id": "yc-dream3d",
       "name": "Dream3D",
       "slug": "dream3d",
-      "one_liner": "We build tools to help humanity predict the future.",
-      "long_description": "Dream3D is an AI research lab that builds tools to help humanity predict the future.",
+      "one_liner": "We build models to predict the future.",
+      "long_description": "Dream3D is an AI research lab that builds models to predict the future.",
       "website": "https://dream3d.com",
       "yc_url": "https://www.ycombinator.com/companies/dream3d",
       "yc_batch": "Winter 2023",
@@ -11306,8 +11301,8 @@
       "id": "yc-freeport-markets",
       "name": "Freeport Markets",
       "slug": "freeport-markets",
-      "one_liner": "Trade Anything",
-      "long_description": "Freeport is a trading platform for pre-IPO shares, equities, crypto, and perpetual futures. Our AI analysts turn trusted social and financial media into a real-time feed of market-moving news and actionable trade ideas.",
+      "one_liner": "Fractional options 24/7. Stock and pre-IPO perpetual futures.",
+      "long_description": "Trade fractional options 24/7, even on weekends. Go long or short on stocks and pre-IPO markets through perpetual futures. Freeport offers up to 50\u00d7 leverage on select markets.\r\n\r\nWhen news breaks after hours, Freeport\u2019s AI alerts show you which companies it could affect. You can go from the headline to the trade on your phone.\r\n\r\nBacked by Y Combinator.",
       "website": "https://www.freeportmarkets.com/",
       "yc_url": "https://www.ycombinator.com/companies/freeport-markets",
       "yc_batch": "Fall 2025",
@@ -11329,7 +11324,7 @@
         "New York City, NY, USA"
       ],
       "is_hiring": false,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/7785e7f2104cbe8c0fd7a9462d42a9b03d5aeb86.png",
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/1aee748422a7ac43551f7f97b04e8173e63d6cb7.png",
       "sponsorship": null
     },
     {
@@ -11655,33 +11650,6 @@
       ],
       "is_hiring": false,
       "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/7861de884111e3c22dce9bd8a25a30fafb7149ec.png",
-      "sponsorship": null
-    },
-    {
-      "id": "yc-gauss",
-      "name": "Gauss",
-      "slug": "gauss",
-      "one_liner": "AI agent that helps consumers lower the cost of debt automatically",
-      "long_description": "Gauss is building an AI credit agent that automatically lowers the cost of consumers\u2019 debt.\r\n\r\nThe product connects to a user\u2019s credit profile, continuously monitors balances and available offers, and executes refinances or restructurings when it can materially improve terms.\r\n\r\nFor credit card debt, Gauss can track and automatically pay off any expensive balance on connected cards from an instantly originated line of credit, saving users thousands of dollars on interest charges and helping them pay off faster.",
-      "website": "https://gauss.money",
-      "yc_url": "https://www.ycombinator.com/companies/gauss",
-      "yc_batch": "Winter 2022",
-      "team_size": 16,
-      "stage": "Early",
-      "status": "Active",
-      "industries": [
-        "Fintech",
-        "Consumer Finance"
-      ],
-      "tags": [
-        "Fintech",
-        "Consumer"
-      ],
-      "locations": [
-        "New York City, NY, USA"
-      ],
-      "is_hiring": false,
-      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/47cb34b7397c027f788b4eed1a3ea9abfcb1c1df.png",
       "sponsorship": null
     },
     {
@@ -16161,6 +16129,34 @@
       "sponsorship": null
     },
     {
+      "id": "yc-pennant",
+      "name": "Pennant",
+      "slug": "pennant",
+      "one_liner": "The World Model for Corporate Governance",
+      "long_description": "Led by former institutional proxy voters and technologists with a collective 20+ years of experience, Pennant gives institutional investors, public companies, and corporate advisors voting and governance intelligence to act on their own principles at scale.",
+      "website": "https://www.getpennant.ai",
+      "yc_url": "https://www.ycombinator.com/companies/pennant",
+      "yc_batch": "Summer 2026",
+      "team_size": 2,
+      "stage": "Early",
+      "status": "Active",
+      "industries": [
+        "Fintech",
+        "Asset Management"
+      ],
+      "tags": [
+        "Fintech",
+        "Investing",
+        "AI"
+      ],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": false,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/7fbb4be6497bcd38a1210a0561cf3eb84422ab32.png",
+      "sponsorship": null
+    },
+    {
       "id": "yc-physical-turing",
       "name": "Physical Turing",
       "slug": "physical-turing",
@@ -18003,6 +17999,30 @@
       ],
       "is_hiring": false,
       "logo_url": "/company/thumb/missing.png",
+      "sponsorship": null
+    },
+    {
+      "id": "yc-sila",
+      "name": "Sila",
+      "slug": "sila",
+      "one_liner": "",
+      "long_description": "Sila is the AI deployment firm that helps companies become AI-native across every team with real outcomes through Soah, a company-wide agent workspace.\r\n\r\nOur mission is to bring frontier AI to every company in the world.",
+      "website": "https://silahq.com",
+      "yc_url": "https://www.ycombinator.com/companies/sila",
+      "yc_batch": "Winter 2026",
+      "team_size": 2,
+      "stage": "Early",
+      "status": "Active",
+      "industries": [
+        "B2B",
+        "Productivity"
+      ],
+      "tags": [],
+      "locations": [
+        "New York City, NY, USA"
+      ],
+      "is_hiring": false,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/d5b574a54a6e48e7220dd587013751189dd89a6f.png",
       "sponsorship": null
     },
     {
@@ -21035,7 +21055,7 @@
       "name": "tash",
       "slug": "tash",
       "one_liner": "The S&P of Trading Cards",
-      "long_description": "tash is building the investment platform for sports and trading cards. We create professionally constructed portfolios of iconic, investment-grade cards, giving investors exposure to the asset class without the hassle of selecting, buying, storing, and selling individual cards.\r\n\r\nTrading card investing remains fragmented, opaque, and difficult to access. tash is building the infrastructure to make the asset class simpler, more transparent, and professionally managed. We are currently pursuing SEC qualification to launch regulated investment offerings backed by trading cards.",
+      "long_description": "tash (www.tradetash.com) is building financial markets for collectibles, starting with trading cards.\r\n\r\nCollectibles represent a global asset class, yet investing in them still requires sourcing, authenticating, storing, and selling individual assets. For most investors, gaining diversified exposure to these markets remains difficult.\r\n\r\nWe're building index-based investment products backed by physical collectibles, allowing investors to gain exposure to entire markets through a single investment.",
       "website": "https://www.tradetash.com",
       "yc_url": "https://www.ycombinator.com/companies/tash",
       "yc_batch": "Summer 2026",
